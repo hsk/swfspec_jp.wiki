@@ -20,3 +20,8 @@
 |フィールド|型|コメント|
 | --- | --- | --- |
 |BitmapPixelData|ARGB[image data size]|Array of pixel colors. Number of<br>entries is BitmapWidth *<br>BitmapHeight. The RGB data<br>must already be multiplied by<br>the alpha channel value.|
+
+
+### 移動 
+* 前のページ : [ビットマップ](ビットマップ)
+* 次のページ : [ビットマップ](ビットマップ)
