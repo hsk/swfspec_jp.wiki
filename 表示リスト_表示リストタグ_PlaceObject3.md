@@ -17,6 +17,7 @@ PlaceFlagHasCharacter と PlaceFlagHasImage の両方が定義されている時
 キャッシュすることで、オブジェクトの内容が変更されない時はレンダリングの速度が向上します。
 
 * アルファ合成時のブレンドモードには、次のようなものが使用できます。
+
 |Add|Layer|
 | --- | --- |
 |Alpha|Lighten|
@@ -27,6 +28,7 @@ PlaceFlagHasCharacter と PlaceFlagHasImage の両方が定義されている時
 |Invert||
 
 * 表示オブジェクトに適用できるフィルタには次のようなものがあります。フィルタの追加と共に、表示オブジェクトはビットマップキャッシュされます。
+
 |Bevel|Drop shadow|
 | --- | --- |
 |Blur|Glow|
