@@ -1,1 +1,5 @@
-Thinking like that is really imverssipe http://asilfsod.com [url=http://zclfkicsgy.com]zclfkicsgy[/url] [link=http://dykvww.com]dykvww[/link]
+#  MATRIX レコード
+
+### 移動
+* 前のページ : [矩形レコード](基本的なデータ型_矩形レコード)
+* 次のページ : [色変換レコード](基本的なデータ型_色変換レコード)

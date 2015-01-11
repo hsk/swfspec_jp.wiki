@@ -1,4 +1,4 @@
-## DefineBitsJPEG2 [#x2a64eb0]
+## DefineBitsJPEG2 
 
 |フィールド|型|コメント|
 | --- | --- | --- |

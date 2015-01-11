@@ -1,4 +1,4 @@
-## ImportAssets [#t2e29c70]
+## ImportAssets 
 
 ImportAssets タグは、キャラクタを他の SWF ファイルからインポートします。
 インポートする SWF ファイルの場所は、 URL で指定します。
@@ -15,7 +15,7 @@ Flash Player 8 以降では、 ImportAssets は無視されます。
 ImportAssets は、 SWF 5 以降 ～ SWF 7 以前の範囲で使用可能です。
 
 
-### ImportAssets [#p3b2c90c]
+### ImportAssets 
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -28,6 +28,6 @@ ImportAssets は、 SWF 5 以降 ～ SWF 7 以前の範囲で使用可能です�
 |TagN|[UI16](基本的なデータ型_整数型とバイトオーダー)|インポートする最後のキャラクタのキャラクタ ID|
 |NameN|[STRING](基本的なデータ型_文字列の値)|インポートする最後のキャラクタの識別子|
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [ExportAssets](制御タグ_ExportAssets)
 * 次のページ : [EnableDebugger](制御タグ_EnableDebugger)

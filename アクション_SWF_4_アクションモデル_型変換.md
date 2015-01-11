@@ -1,6 +1,6 @@
-## 型変換 [#d94b704a]
+## 型変換 
 
-### ActionToInteger [#ActionToInteger]
+### ActionToInteger 
 
 ActionToInteger は、 1 つの値を整数型に変換します。
 
@@ -16,7 +16,7 @@ ActionToInteger は、次のことを行います。
 1. 結果の整数をスタックにプッシュします。
 
 
-### ActionCharToAscii [#ActionCharToAscii]
+### ActionCharToAscii 
 
 ActionCharToAscii は、 文字を ASCII コードに変換します。
 
@@ -31,7 +31,7 @@ ActionCharToAscii は、次のことを行います。
 1. 結果の文字コードをスタックにプッシュします。
 
 
-### ActionAsciiToChar [#ActionAsciiToChar]
+### ActionAsciiToChar 
 
 ActionAsciiToChar は、 文字コードの値を ASCII 文字に変換します。
 
@@ -46,7 +46,7 @@ ActionAsciiToChar は、次のことを行います。
 1. 結果の文字をスタックにプッシュします。
 
 
-### ActionMBCharToAscii [#ActionMBCharToAscii]
+### ActionMBCharToAscii 
 
 ActionMBCharToAscii は、 マルチバイト文字を文字コードに変換します。
 
@@ -62,7 +62,7 @@ ActionMBCharToAscii は、次のことを行います。
 最初のバイトが上位バイト、 2 番目のバイトが下位バイトとして扱われます。
 1. 結果の文字コードをスタックにプッシュします。
 
-### ActionMBAsciiToChar [#ActionMBAsciiToChar]
+### ActionMBAsciiToChar 
 
 ActionMBAsciiToChar は、 文字コードの値をマルチバイト文字に変換します。
 
@@ -78,6 +78,6 @@ ActionMBAsciiToChar は、次のことを行います。
 最初のバイトが上位バイト、 2 番目のバイトが下位バイトとして扱われます。
 1. 結果の文字をスタックにプッシュします。
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [文字列操作](アクション_SWF_4_アクションモデル_文字列操作)
 * 次のページ : [フロー制御](アクション_SWF_4_アクションモデル_フロー制御)

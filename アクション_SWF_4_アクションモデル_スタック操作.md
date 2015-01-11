@@ -1,8 +1,8 @@
-## スタック操作 [#m1ace71f]
+## スタック操作 
 
 このセクションではスタック操作について記述します。
 
-### ActionPush [#ActionPush]
+### ActionPush 
 
 ActionPush は、 1 つ以上の値をスタックにプッシュします。
 
@@ -32,7 +32,7 @@ ActionDefineFunction2 を使うことによって、 256 個までのレジス�
 ActionPush の最初のフィールドの ACTIONRECORD の中の Length 値は、 ACTIONRECORD に続く Type と値の総バイトサイズを定義します。
 1 つ以上の Type と値のフィールドの組が最初のフィールドに続き、これらを合計したサイズが ACTIONRECORD の Length フィールドにセットされます。
 
-### ActionPop [#ActionPop]
+### ActionPop 
 
 ActionPop は、スタックから値をポップし、スタック上の値を破棄します。
 
@@ -40,6 +40,6 @@ ActionPop は、スタックから値をポップし、スタック上の値を�
 | --- | --- | --- |
 |ActionPop|[ACTIONRECORDHEADER](アクション_SWF_3_アクションモデル_SWF_3_アクション#ActionRecordHeader)|ActionCode = 0x17|
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [SWF 4 アクション](アクション_SWF_4_アクションモデル_SWF_4_アクション)
 * 次のページ : [算術演算](アクション_SWF_4_アクションモデル_算術演算)

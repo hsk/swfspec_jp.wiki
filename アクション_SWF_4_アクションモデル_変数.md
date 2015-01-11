@@ -1,6 +1,6 @@
-## 変数 [#p31e05a5]
+## 変数 
 
-### ActionGetVariable [#ActionGetVariable]
+### ActionGetVariable 
 
 ActionGetVariable は、変数の値を取得します。
 
@@ -16,7 +16,7 @@ ActionGetVariable は、次のことを行います。
 他の実行コンテキスト中の変数は、変数名にターゲットパスとコロンからなる接頭辞を付けて参照します。
 例えば /A/B:FOO は、 /A/B にあるムービークリップの変数 FOO を参照します。
 
-### ActionSetVariable [#ActionSetVariable]
+### ActionSetVariable 
 
 ActionSetVariable は、変数の値を設定します。
 
@@ -33,6 +33,6 @@ ActionSetVariable は、次のことを行います。
 他の実行コンテキスト中の変数は、変数名にターゲットパスとコロンからなる接頭辞を付けて参照します。
 例えば /A/B:FOO は、 /A/B にあるムービークリップの変数 FOO を参照します。
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [フロー制御](アクション_SWF_4_アクションモデル_フロー制御)
 * 次のページ : [ムービー制御](アクション_SWF_4_アクションモデル_ムービー制御)

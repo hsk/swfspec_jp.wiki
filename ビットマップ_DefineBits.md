@@ -1,4 +1,4 @@
-## DefineBits [#ye840c2b]
+## DefineBits 
 
 |フィールド|型|コメント|
 | --- | --- | --- |

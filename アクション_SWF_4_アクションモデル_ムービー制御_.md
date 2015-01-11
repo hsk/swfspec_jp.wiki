@@ -1,6 +1,6 @@
-## ムービー制御 [#pcb63ee1]
+## ムービー制御 
 
-### ActionGetURL2 [#ActionGetURL2]
+### ActionGetURL2 
 
 ActionGetURL2 は、 URL からデータを取得します (スタックベース版)。
 
@@ -35,7 +35,7 @@ LoadVariablesFlag を指定しない状態で LoadTargetFlag が指定された�
 このレスポンスは、 HTML ドキュメントとしてではなく、 子ファイルとして指定されたスプライトにロードされます。
 
 
-### ActionGotoFrame2 [#ActionGotoFrame2]
+### ActionGotoFrame2 
 
 ActionGotoFrame2 は、 フレームに移動します (スタックベース版)。
 
@@ -57,7 +57,7 @@ ActionGotoFrame2 は次のことを行います。
 1. Play flag がセットされている時、指定されたフレームに移動した後、それを囲むムービークリップの再生が開始される。
 セットされていない場合、指定されたフレームに移動した後、停止する。
 
-### ActionSetTarget2 [#ActionSetTarget2]
+### ActionSetTarget2 
 
 ActionSetTarget2 は、現在のコンテキストを設定します (スタックベース版)。
 
@@ -68,7 +68,7 @@ ActionSetTarget2 は、現在のコンテキストを設定します (スタッ�
 ActionSetTarget2 は、ターゲットをスタックからポップし、それを現在のアクティブコンテキストに設定します。
 このアクションは [ActionSetTarget](アクション_SWF_3_アクションモデル#ActionSetTarget) とほぼ同じ動作をしますが、式の評価結果をターゲットパスとして使用することができます。
 
-### ActionGetProperty [#ActionGetProperty]
+### ActionGetProperty 
 
 ActionGetProperty は、ファイルプロパティを取得します。
 
@@ -110,7 +110,7 @@ _quality, _xmouse, _ymouse プロパティは、 SWF 5 以降で使用可能で�
 |_xmouse|20|
 |_ymouse|21|
 
-### ActionSetProperty [#ActionSetProperty]
+### ActionSetProperty 
 
 ActionSetProperty は、ファイルプロパティをセットします。
 
@@ -125,7 +125,7 @@ ActionSetProperty は、次のことを行います。
 1. ''target'' をスタックからポップする
 1. ターゲットパス ''target'' にあるムービークリップの、列挙されたプロパティの中の ''index'' の内容を ''value'' に設定します。
 
-### ActionCloneSprite [#ActionCloneSprite]
+### ActionCloneSprite 
 
 ActionCloneSprite は、スプライトをコピー (クローン) します。
 
@@ -140,7 +140,7 @@ ActionCloneSprite は、次のことを行います。
 1. ''source'' をスタックからポップする
 1. ''source'' で指定されたムービークリップを、新しい名前 ''target'' を使ってコピーし、Z オーダー ''depth'' に配置します。
 
-### ActionRemoveSprite [#ActionRemoveSprite]
+### ActionRemoveSprite 
 
 ActionRemoveSprite は、クローンスプライトを取り除きます。
 
@@ -153,7 +153,7 @@ ActionRemoveSprite は、次のことを行います。
 1. ''target'' をスタックからポップする
 1. ターゲットパス ''target'' で指定されたクローンスプライトを取り除きます。
 
-### ActionStartDrag [#ActionStartDrag]
+### ActionStartDrag 
 
 ActionStartDrag は、ムービークリップのドラッグを開始します。
 
@@ -175,7 +175,7 @@ __lockcenter__ が 0 でない場合、ドラッグするムービークリッ�
 * y1 をスタックからポップする
 * x1 をスタックからポップする
 
-### ActionEndDrag [#ActionEndDrag]
+### ActionEndDrag 
 
 ActionEndDrag は、ドラッグ操作を終了します。
 
@@ -183,7 +183,7 @@ ActionEndDrag は、ドラッグ操作を終了します。
 | --- | --- | --- |
 |ActionEndDrag|ACTIONRECORDHEADER|ActionCode = 0x28|
 
-### ActionWaitForFrame2 [#ActionWaitForFrame2]
+### ActionWaitForFrame2 
 
 ActionWaitForFrame2 は、フレームのロード完了を待ちます (スタックベース版)。
 
@@ -199,6 +199,6 @@ ActionWaitForFrame2 は、次のことを行います。
 
 __frame__ の値は、 [ActionGotoFrame2](#ActionGotoFrame2) と同じ方法で評価されます。
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [変数](アクション_SWF_4_アクションモデル_変数)
 * 次のページ : [ユーティリティ](アクション_SWF_4_アクションモデル_ユーティリティ)
