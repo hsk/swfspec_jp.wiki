@@ -1,4 +1,4 @@
-(Flash SWF Spec)(Flash SWF Spec)
+(Flash SWF Spec)[Flash SWF Spec]
 
 ## Flash SWF Spec
 SWF 10 の仕様書の翻訳始めました。
