@@ -1,8 +1,8 @@
-## SWF 3 アクション [#s50f71e4]
+## SWF 3 アクション 
 
 ここで挙げられたアクションは SWF 3 で使用できます。
 
-### DoAction [#DoAction]
+### DoAction 
 
 DoAction は、現在のフレームが完了した時に Flash Player に対してアクションのリストを実行するように指示します。
 アクションは DoAction タグがフレームのどこに出現したかということに関係なく、 ShowFrame タグが出現した時に実行されます。
@@ -14,21 +14,21 @@ SWF 9 以降では、 FileAttributes タグの ActionScript3 フィールドに 
 |Actions|[ACTIONRECORD](#ActionRecord) [0 個以上]|実行するアクションのリスト<br>(次の ActionRecord 参照)|
 |ActionEndFlag|[UI8](基本的なデータ型_整数型とバイトオーダー) = 0|常に 0|
 
-### ACTIONRECORD [#ActionRecord]
+### ACTIONRECORD 
 
 ACTIONRECORD は、 ACTIONRECORDHEADER と、それに続くアクションのデータのかたまりから成ります。
 ACTIONRECORDHEADER は ActionCode を使って実行するアクションを指定します。
 アクションがヘッダの後にデータを必要とする場合、 ActionCode の上位ビットは 1 にセットされます。これは ActionCode が、後に続く 16 bit の長さのアクションデータのかたまりを必要とすることを示します。
 注：多くのアクションで Length 以降のデータのかたまりは指定されません。その場合、命令は 1 バイトの種類のデータのみで構成されます。
 
-### ACTIONRECORDHEADER [#ActionRecordHeader]
+### ACTIONRECORDHEADER 
 |フィールド|型|コメント|
 | --- | --- | --- |
 |ActionCode|[UI8](基本的なデータ型_整数型とバイトオーダー)|アクションコード|
 |Length|If code >= 0x80, [UI16](基本的なデータ型_整数型とバイトオーダー)|ActionCode と Length フィールドを含まない、 ACTIONRECORDHEADER のバイト数|
 
 
-### ActionGotoFrame [#ActionGotoFrame]
+### ActionGotoFrame 
 
 ActionGotoFrame は、 現在のファイル中の指定されたフレームに移動する命令です。
 
@@ -38,7 +38,7 @@ ActionGotoFrame は、 現在のファイル中の指定されたフレームに
 |Frame|[UI16](基本的なデータ型_整数型とバイトオーダー)|フレームインデックス|
 
 
-### ActionGetURL [#ActionGetURL]
+### ActionGetURL 
 
 ActionGetURL は、 UrlString で指定された URL からデータを取得する命令です。
 URL は色んなタイプにすることができます。HTML ファイル、画像または他の SWF ファイル等です。
@@ -52,7 +52,7 @@ URL は色んなタイプにすることができます。HTML ファイル、�
 |UrlString|[STRING](基本的なデータ型_文字列の値)|ターゲット URL 文字列|
 |TargetString|[STRING](基本的なデータ型_文字列の値)|ターゲット文字列|
 
-### ActionNextFrame [#ActionNextFrame]
+### ActionNextFrame 
 
 ActionNextFrame は、現在のファイル中の次のフレームに進める命令です。
 
@@ -60,7 +60,7 @@ ActionNextFrame は、現在のファイル中の次のフレームに進める�
 | --- | --- | --- |
 |ActionNextFrame|[ACTIONRECORDHEADER](#ActionRecordHeader)|ActionCode = 0x04|
 
-### ActionPreviousFrame [#ActionPreviousFrame]
+### ActionPreviousFrame 
 
 ActionPreviousFrame は、現在のファイル中の前のフレームに進める命令です。
 
@@ -68,7 +68,7 @@ ActionPreviousFrame は、現在のファイル中の前のフレームに進め
 | --- | --- | --- |
 |ActionPrevFrame|[ACTIONRECORDHEADER](#ActionRecordHeader)|ActionCode = 0x05|
 
-### ActionPlay [#ActionPlay]
+### ActionPlay 
 
 ActionPlay は、現在のフレームから再生を開始する命令です。
 
@@ -76,7 +76,7 @@ ActionPlay は、現在のフレームから再生を開始する命令です。
 | --- | --- | --- |
 |ActionPlay|[ACTIONRECORDHEADER](#ActionRecordHeader)|ActionCode = 0x06|
 
-### ActionStop [#ActionStop]
+### ActionStop 
 
 ActionStop は、現在のフレームで再生を停止する命令です。
 
@@ -84,7 +84,7 @@ ActionStop は、現在のフレームで再生を停止する命令です。
 | --- | --- | --- |
 |ActionStop|[ACTIONRECORDHEADER](#ActionRecordHeader)|ActionCode = 0x07|
 
-### ActionToggleQuality [#ActionToggleQuality]
+### ActionToggleQuality 
 
 ActionToggleQuality は、High と Low で描画品質を切り替える命令です。
 
@@ -92,7 +92,7 @@ ActionToggleQuality は、High と Low で描画品質を切り替える命令�
 | --- | --- | --- |
 |ActionToggleQualty|[ACTIONRECORDHEADER](#ActionRecordHeader)|ActionCode = 0x08|
 
-### ActionStopSounds [#ActionStopSounds]
+### ActionStopSounds 
 
 ActionStopSounds は、再生中の全ての音声を停止する命令です。
 
@@ -100,7 +100,7 @@ ActionStopSounds は、再生中の全ての音声を停止する命令です。
 | --- | --- | --- |
 |ActionStopSounds|[ACTIONRECORDHEADER](#ActionRecordHeader)|ActionCode = 0x09|
 
-### ActionWaitForFrame [#ActionWaitForFrame]
+### ActionWaitForFrame 
 
 ActionWaitForFrame は、指定されたフレームで停止する命令です。
 それ以外の場合、指定された数のアクションをスキップします。
@@ -111,7 +111,7 @@ ActionWaitForFrame は、指定されたフレームで停止する命令です�
 |Frame|[UI16](基本的なデータ型_整数型とバイトオーダー)|停止するフレーム|
 |SkipCount|[UI8](基本的なデータ型_整数型とバイトオーダー)|フレームがロードされていない時のスキップするアクションの数|
 
-### ActionSetTarget [#ActionSetTarget]
+### ActionSetTarget 
 
 ActionSetTarget は後に続くアクションのコンテキストを切り替える命令です。
 現在のファイルの名前付きオブジェクト (TargetName) に適用します。
@@ -133,7 +133,7 @@ SetTarget &quot;spinner&quot; で spinner オブジェクトを SetTarget &quot;
 |ActionSetTarget|[ACTIONRECORDHEADER](#ActionRecordHeader)|ActionCode = 0x8B|
 |TargetName|[STRING](基本的なデータ型_文字列の値)|アクションターゲットのターゲット|
 
-### ActionGoToLabel [#ActionGoToLabel]
+### ActionGoToLabel 
 
 ActionGoToLabel は、ラベルで指定されたフレームに移動する命令です。
 [FrameLabel](制御タグ_FrameLabel) タグを使うことでフレームにラベルを関連付けることができます。
@@ -143,6 +143,6 @@ ActionGoToLabel は、ラベルで指定されたフレームに移動する命�
 |ActionGoToLabel|[ACTIONRECORDHEADER](#ActionRecordHeader)|ActionCode = 0x8C|
 |Label|[STRING](基本的なデータ型_文字列の値)|フレームラベル|
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [SWF 3 アクションモデル](アクション_SWF_3_アクションモデル)
 * 次のページ : [SWF 4 アクションモデル](アクション_SWF_4_アクションモデル)

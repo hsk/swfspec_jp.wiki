@@ -1,8 +1,8 @@
-## 算術演算 [#e6e4ace7]
+## 算術演算 
 
 このセクションでは、算術演算について記述します。
 
-### ActionAdd [#ActionAdd]
+### ActionAdd 
 
 ActionAdd は 2 つの値を加算し、結果をスタックにプッシュします。
 
@@ -18,7 +18,7 @@ ActionAdd は次のことを行います。
 1. A と B の値を加算する
 1. A + B の結果をスタックにプッシュする
 
-### ActionSubtract [#ActionSubtract]
+### ActionSubtract 
 
 ActionSubtract は 2 つの値を減算し、結果をスタックにプッシュします。
 
@@ -34,7 +34,7 @@ ActionSubtract は次のことを行います。
 1. B から A の値を減算する
 1. B - A の結果をスタックにプッシュする
 
-### ActionMultiply [#ActionMultiply]
+### ActionMultiply 
 
 ActionMultiply は 2 つの値を乗算し、結果をスタックにプッシュします。
 
@@ -50,7 +50,7 @@ ActionMultiply は次のことを行います。
 1. A と B の値を乗算する
 1. A * B の結果をスタックにプッシュする
 
-### ActionDivide [#ActionDivide]
+### ActionDivide 
 
 ActionMultiply は 2 つの値を除算し、結果をスタックにプッシュします。
 
@@ -68,6 +68,6 @@ ActionDivide は次のことを行います。
 1. SWF 5 以降: A が 0 の場合、結果の値として NaN, Infinity, -Infinity のいずれかがスタックにプッシュされる。
 SWF 4: A が 0 の場合、結果の値が文字列の #ERROR# になる。
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [スタック操作](アクション_SWF_4_アクションモデル_スタック操作)
 * 次のページ : [数値比較](アクション_SWF_4_アクションモデル_数値比較)

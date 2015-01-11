@@ -1,4 +1,4 @@
-## ImportAssets2 [#y2c0f6c8]
+## ImportAssets2 
 
 ImportAssets2 タグは、 [ImportAssets](制御タグ_ImportAssets) を置き換えるもので、 SWF 8 以降で使用できます。
 今のところ、機能的には ImportAssets2 と ImportAssets タグは同じものです。
@@ -14,7 +14,7 @@ ImportAssets2 タグは、キャラクタを他の SWF ファイルからイン�
 
 ImportAssets2 は、 SWF 8 以降で使用可能です。
 
-### ImportAssets2 [#g28a00e0]
+### ImportAssets2 
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -29,6 +29,6 @@ ImportAssets2 は、 SWF 8 以降で使用可能です。
 |TagN|[UI16](基本的なデータ型_整数型とバイトオーダー)|インポートする最後のキャラクタのキャラクタ ID|
 |NameN|[STRING](基本的なデータ型_文字列の値)|インポートする最後のキャラクタの識別子|
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [FileAttributes](制御タグ_FileAttributes)
 * 次のページ : [SymbolClass](制御タグ_SymbolClass)

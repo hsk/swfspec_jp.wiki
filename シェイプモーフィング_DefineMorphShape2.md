@@ -1,4 +1,4 @@
-### DefineMorphShape2 [#DefineMorphShape2]
+### DefineMorphShape2 
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -13,6 +13,6 @@
 |UsesScalingStrokes|UB[1]|If 1, the shape contains at least<br>one scaling stroke.|
 |Offset|UI32|Indicates offset to EndEdges|
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [DefineMorphShape](シェイプモーフィング_DefineMorphShape)
 * 次のページ : [変形塗りスタイル](シェイプモーフィング_変形塗りスタイル)

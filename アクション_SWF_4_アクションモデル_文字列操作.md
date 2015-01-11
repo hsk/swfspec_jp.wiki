@@ -1,6 +1,6 @@
-## 文字列操作 [#h434919c]
+## 文字列操作 
 
-### ActionStringEquals [#ActionStringEquals]
+### ActionStringEquals 
 
 ActionStringEquals は、2 つの文字列が等しいかテストします。
 
@@ -21,7 +21,7 @@ SWF 4: 1 がスタックにプッシュされる。
 SWF 5 以降: false がスタックにプッシュされる。
 SWF 4: 0 がスタックにプッシュされる。
 
-### ActionStringLength [#ActionStringLength]
+### ActionStringLength 
 
 ActionStringLength は、1 つの文字列の長さを取得します。
 
@@ -34,7 +34,7 @@ ActionStringLength は、次のことを行います。
 1. 文字列をスタックからポップする
 1. 文字列の長さを測って、スタックにプッシュする
 
-### ActionStringAdd [#ActionStringAdd]
+### ActionStringAdd 
 
 ActionStringAdd は、2 つの文字列を連結します。
 
@@ -48,7 +48,7 @@ ActionStringAdd は、次のことを行います。
 1. 値 B をスタックからポップする
 1. BA の順番で文字列を連結し、スタックにプッシュする
 
-### ActionStringExtract [#ActionStringExtract]
+### ActionStringExtract 
 
 ActionStringExtract は、文字列の一部分を取り出します。
 
@@ -64,7 +64,7 @@ ActionStringExtract は、次のことを行います。
 1. ''string'' の、 ''index'' から始まる ''count'' 文字数分を取り出してスタックにプッシュする
 1. ''index'' か ''count'' が整数でない場合は結果が空文字列になる
 
-### ActionStringLess [#ActionStringLess]
+### ActionStringLess 
 
 ActionStringLess は、文字列が他の文字列より小さいかテストします。
 
@@ -83,7 +83,7 @@ SWF 4: 1 をスタックにプッシュする
 SWF 5 以降: false をスタックにプッシュする
 SWF 4: 0 をスタックにプッシュする
 
-### ActionMBStringLength [#ActionMBStringLength]
+### ActionMBStringLength 
 
 ActionMBStringLength は、マルチバイト文字列の長さを取得します。
 
@@ -99,7 +99,7 @@ ActionMBStringLength は、次のことを行います。
 これはマルチバイト版の ActionStringLength です。
 2 バイト文字をサポートするシステムでは、 2 バイト文字が 1 文字としてカウントされます。
 
-### ActionMBStringExtract [#ActionMBStringExtract]
+### ActionMBStringExtract 
 
 ActionMBStringExtract は、マルチバイト文字列の長さを取得します。
 
@@ -118,6 +118,6 @@ ActionMBStringExtract は、次のことを行います。
 これはマルチバイト版の ActionStringExtract です。
 2 バイト文字をサポートするシステムでは、 2 バイト文字が 1 文字としてカウントされます。
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [論理演算](アクション_SWF_4_アクションモデル_論理演算)
 * 次のページ : [型変換](アクション_SWF_4_アクションモデル_型変換)

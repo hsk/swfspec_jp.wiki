@@ -1,6 +1,6 @@
-## ユーティリティ [#f0a22bf9]
+## ユーティリティ 
 
-### ActionTrace [#ActionTrace]
+### ActionTrace 
 
 ActionTrace は、デバッグ用の文字列を送信します。
 
@@ -16,7 +16,7 @@ ActionTrace は次のことを行います。
 
 Flash Player の中では何も起こりません。
 
-### ActionGetTime [#ActionGetTime]
+### ActionGetTime 
 
 ActionGetTime は、 Flash Player が起動してからの時間をミリ秒単位で報告します。
 
@@ -29,7 +29,7 @@ ActionGetTime は次のことを行います。
 1. Flash Player が起動してからの時間を、ミリ秒単位の整数の値で割り出す
 1. その値をスタックにプッシュする
 
-### ActionRandomNumber [#ActionRandomNumber]
+### ActionRandomNumber 
 
 ActionRandomNumber は、乱数を生成します。
 
@@ -43,6 +43,6 @@ ActionRandomNumber は次のことを行います。
 1. 最小値 0 、最大値 (''maximum'' - 1) の範囲で、整数の乱数を生成する
 1. 生成された値をスタックにプッシュする
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [ムービー制御](アクション_SWF_4_アクションモデル_ムービー制御)
 * 次のページ : [SWF 5 アクションモデル](アクション_SWF_5_アクションモデル)

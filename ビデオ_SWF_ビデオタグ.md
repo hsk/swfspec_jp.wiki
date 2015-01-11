@@ -1,8 +1,8 @@
-## SWF video tags [#hd2a28b3]
+## SWF video tags 
 
-## DefineVideoStream [#f664ff9b]
+## DefineVideoStream 
 
-### DefineVideoStream [#DefineVideoStream]
+### DefineVideoStream 
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -16,9 +16,9 @@
 |VideoFlagsSmoothing|UB[1]|0 = smoothing off (faster)<br>1 = smoothing on (higher<br>quality)|
 |CodecID|UI8|2 = Sorenson H.263<br>3 = Screen video (SWF 7 and<br>later only)<br>4 = VP6 (SWF 8 and later only)<br>5 = VP6 video with alpha<br>channel (SWF 8 and later only)|
 
-## VideoFrame [#i47192e4]
+## VideoFrame 
 
-### VideoFrame [#VideoFrame]
+### VideoFrame 
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -27,6 +27,6 @@
 |FrameNum|UI16|Sequence number of this frame<br>within its video stream|
 |VideoData|if CodecID = 2<br>H263VIDEOPACKET<br>if CodecID = 3<br>SCREENVIDEOPACKET<br>if CodecID = 4<br>VP6SWFVIDEOPACKET<br>if CodecID = 5<br>VP6SWFALPHAVIDEOPACKET<br>if CodecID = 6<br>SCREENV2VIDEOPACKET|Video frame payload|
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [On2 Truemotion VP6 ビットストリームフォーマット](ビデオ_On2_Truemotion_VP6_ビットストリームフォーマット)
 * 次のページ : [[バイナリデータ]]

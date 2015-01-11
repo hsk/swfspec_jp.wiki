@@ -35,7 +35,7 @@ if, for example, Flash Player is running on a slow or busy CPU.
 The FrameCount is the total number of frames in this SWF file.
 
 
-## SWF file structure [#g4d025fe]
+## SWF file structure 
 
 Following the header is a series of tagged data blocks. All tags share a common format, so any
 program parsing a SWF file can skip over blocks it does not understand. Data inside the block

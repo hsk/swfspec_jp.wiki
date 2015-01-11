@@ -1,4 +1,4 @@
-## ScriptLimits [#ma40ec58]
+## ScriptLimits 
 
 ScriptLimits タグには 2 つのフィールドがあり、デフォルトの最大再帰深度と ActionScript のタイムアウト時間をオーバーライドします。
 
@@ -12,7 +12,7 @@ ScriptTimeoutSeconds フィールドは、 ActionScript の最大処理秒数を
 
 ScriptLimits は、 SWF 7 以降で使用可能です。
 
-### ScriptLimits [#b8baef3e]
+### ScriptLimits 
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -20,6 +20,6 @@ ScriptLimits は、 SWF 7 以降で使用可能です。
 |MaxRecursionDepth|[UI16](基本的なデータ型_整数型とバイトオーダー)|再帰の最大の深さ|
 |ScriptTimeoutSeconds|[UI16](基本的なデータ型_整数型とバイトオーダー)|警告ダイアログボックスが表示されるまでの<br>ActionScript の最大実行時間|
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [EnableDebugger2](制御タグ_EnableDebugger2)
 * 次のページ : [SetTabIndex](制御タグ_SetTabIndex)

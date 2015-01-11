@@ -1,4 +1,4 @@
-### DefineMorphShape [#DefineMorphShape]
+### DefineMorphShape 
 
 
 |フィールド|型|コメント|
@@ -13,6 +13,6 @@
 |StartEdges|SHAPE|Contains the set of edges and<br>the style bits that indicate style<br>changes (for example, MoveTo,<br>FillStyle, and LineStyle).<br>Number of edges must equal<br>the number of edges in<br>EndEdges.|
 |EndEdges|SHAPE|Contains only the set of edges,<br>with no style information.<br>Number of edges must equal<br>the number of edges in<br>StartEdges.|
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [[シェイプモーフィング]]
 * 次のページ : [DefineMorphShape2](シェイプモーフィング_DefineMorphShape2)

@@ -1,9 +1,9 @@
-## DefineSceneAndFrameLabelData [#x4d58199]
+## DefineSceneAndFrameLabelData 
 
 DefineSceneAndFrameLabelData タグは、ムービークリップ用のシーンとフレームラベルデータから成ります。
 シーンはメインタイムラインのみをサポートしています。他の全てのムービークリップは 1 つのシーンとしてエクスポートされます。
 
-### DefineSceneAndFrameLabelData [#d74e1361]
+### DefineSceneAndFrameLabelData 
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -21,6 +21,6 @@ DefineSceneAndFrameLabelData タグは、ムービークリップ用のシーン
 |FrameNumN|[EncodedU32](基本的なデータ型_エンコードされた整数)|フレームラベル #N のフレーム番号<br>(0 ベースでシンボルはグローバル化される)|
 |FrameLabelN|[STRING](基本的なデータ型_文字列の値)|フレームラベル #N のフレームラベル文字列|
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [DefineScalingGrid](制御タグ_DefineScalingGrid)
 * 次のページ : [[アクション]]

@@ -1,4 +1,4 @@
-## PlaceObject2 [#x2482337]
+## PlaceObject2 
 
 PlaceObject2 タグは、PlaceObject タグの機能を拡張したものです。
 PlaceObject2 タグはキャラクタを表示リストに追加すること、既に表示リストに存在するキャラクタの属性を変更することの両方が可能です。
@@ -43,7 +43,7 @@ CharacterId は、新しいキャラクタを追加しようとする時にの�
 
 
 
-### PlaceObject2 [#ba8b20fb]
+### PlaceObject2 
 
 最小のファイルフォーマットバージョンは SWF 3 です。
 
@@ -67,7 +67,7 @@ CharacterId は、新しいキャラクタを追加しようとする時にの�
 |ClipDepth|If PlaceFlagHasClipDepth [UI16](基本的なデータ型_整数型とバイトオーダー)|Clip depth (クリッピングレイヤー参照)|
 |ClipActions|If PlaceFlagHasClipActions CLIPACTIONS|SWF5 以降: クリップアクションデータ|
 
-### CLIPACTIONS [#ClipActions]
+### CLIPACTIONS 
 
 クリップアクションはスプライトキャラクタでのみ有効になります。
 クリップアクションはスプライトキャラクタのイベントハンドラを定義します。
@@ -79,7 +79,7 @@ CharacterId は、新しいキャラクタを追加しようとする時にの�
 |ClipActionRecords|CLIPACTIONRECORD [1 つ以上]|個々のイベントハンドラ|
 |ClipActionEndFlag|If SWF version <= 5, [UI16](基本的なデータ型_整数型とバイトオーダー)<br>If SWF version >= 6, [UI32](基本的なデータ型_整数型とバイトオーダー)|常に 0|
 
-### CLIPACTIONRECORD [#CLIPACTIONRECORD]
+### CLIPACTIONRECORD 
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -88,6 +88,6 @@ CharacterId は、新しいキャラクタを追加しようとする時にの�
 |KeyCode|If EventFlags contain ClipEventKeyPress: [UI8](基本的なデータ型_整数型とバイトオーダー)<br>Otherwise absent|トラップするキーコード (DefineButton2 参照)|
 |Actions|[ACTIONRECORD](アクション_SWF_3_アクションモデル_SWF_3_アクション#ActionRecord) [1 つ以上]|実行するアクション|
 
-### 移動 [#u331bbd4]
+### 移動 
 * 前のページ : [PlaceObject](表示リスト_表示リストタグ_PlaceObject)
 * 次のページ : [PlaceObject3](表示リスト_表示リストタグ_PlaceObject3)
