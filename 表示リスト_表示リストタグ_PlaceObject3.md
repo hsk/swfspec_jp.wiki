@@ -38,7 +38,7 @@ SWF 8 以降のバージョンで使用できます。
 |フィールド|型|コメント|
 | --- | --- | --- |
 |Header|[RECORDHEADER](SWFの構造要約_タグのフォーマット)|タグタイプ = 70|
-|PlaceFlagHasClipActions|[UB](基本的なデータ型_ビット値)[1]|SWF 5 以降: クリップアクション有り&br;それ以外の場合、常に 0|
+|PlaceFlagHasClipActions|[UB](基本的なデータ型_ビット値)[1]|SWF 5 以降: クリップアクション有り<br>それ以外の場合、常に 0|
 |PlaceFlagHasClipDepth|[UB](基本的なデータ型_ビット値)[1]|ClipDepth 有り|
 |PlaceFlagHasName|[UB](基本的なデータ型_ビット値)[1]|Name 有り|
 |PlaceFlagHasRatio|[UB](基本的なデータ型_ビット値)[1]|Ratio 有り|
@@ -53,7 +53,7 @@ SWF 8 以降のバージョンで使用できます。
 |PlaceFlagHasBlendMode|[UB](基本的なデータ型_ビット値)[1]|ブレンドモード使用|
 |PlaceFlagHasFilterList|[UB](基本的なデータ型_ビット値)[1]|フィルタリスト使用|
 |Depth|[UI16](基本的なデータ型_整数型とバイトオーダー)|キャラクタの深さ|
-|ClassName|If PlaceFlagHasClassName or &br;(PlaceFlagHasImage and PlaceFlagHasCharacter), &br;String|配置するクラスの名前|
+|ClassName|If PlaceFlagHasClassName or <br>(PlaceFlagHasImage and PlaceFlagHasCharacter), <br>String|配置するクラスの名前|
 |CharacterId|If PlaceFlagHasCharacter, [UI16](基本的なデータ型_整数型とバイトオーダー)|配置するキャラクタの ID|
 |Matrix|If PlaceFlagHasMatrix, [MATRIX](基本的なデータ型_MATRIX_レコード)|変形行列データ|
 |ColorTransform|If PlaceFlagHasColorTransform, [CXFORMWITHALPHA](基本的なデータ型_アルファ値付き色変換レコード)|色変換データ|
@@ -61,8 +61,8 @@ SWF 8 以降のバージョンで使用できます。
 |Name|If PlaceFlagHasName, [STRING](基本的なデータ型_文字列の値)|キャラクタの名前|
 |ClipDepth|If PlaceFlagHasClipDepth, [UI16](基本的なデータ型_整数型とバイトオーダー)|ClipDepth (クリッピングレイヤ参照)|
 |SurfaceFilterList|If PlaceFlagHasFilterList, FILTERLIST|オブジェクトに適用するフィルタのリスト|
-|BlendMode|If PlaceFlagHasBlendMode, [UI8](基本的なデータ型_整数型とバイトオーダー)|0 or 1 = normal&br;2 = layer&br;3 = multiply&br;4 = screen&br;5 = lighten&br;6 = darken&br;7 = difference&br;8 = add&br;9 = subtract&br;10 = invert&br;11 = alpha&br;12 = erase&br;13 = overlay&br;14 = hardlight&br;15 ～ 255 は予約済み|
-|BitmapCache|If PlaceFlagHasCacheAsBitmap, [UI8](基本的なデータ型_整数型とバイトオーダー)|0 = ビットマップキャッシュ無効&br;1 ～ 255 = ビットマップキャッシュ有効|
+|BlendMode|If PlaceFlagHasBlendMode, [UI8](基本的なデータ型_整数型とバイトオーダー)|0 or 1 = normal<br>2 = layer<br>3 = multiply<br>4 = screen<br>5 = lighten<br>6 = darken<br>7 = difference<br>8 = add<br>9 = subtract<br>10 = invert<br>11 = alpha<br>12 = erase<br>13 = overlay<br>14 = hardlight<br>15 ～ 255 は予約済み|
+|BitmapCache|If PlaceFlagHasCacheAsBitmap, [UI8](基本的なデータ型_整数型とバイトオーダー)|0 = ビットマップキャッシュ無効<br>1 ～ 255 = ビットマップキャッシュ有効|
 |ClipActions|If PlaceFlagHasClipActions, [CLIPACTIONS](表示リスト_表示リストタグ_PlaceObject2#ClipActions)|SWF 5 以降: クリップアクションのデータ|
 
 ### FILTERLIST [#FILTERLIST]
@@ -76,7 +76,7 @@ SWF 8 以降のバージョンで使用できます。
 
 |フィールド|型|コメント|
 | --- | --- | --- |
-|FilterID|[UI8](基本的なデータ型_整数型とバイトオーダー)|0 = DropShadowFilter&br;1 = BlurFilter&br;2 = GlowFilter&br;3 = BevelFilter&br;4 = GradientGlowFilter&br;5 = ConvolutionFilter&br;6 = ColorMatrixFilter&br;7 = GradientBevelFilter|
+|FilterID|[UI8](基本的なデータ型_整数型とバイトオーダー)|0 = DropShadowFilter<br>1 = BlurFilter<br>2 = GlowFilter<br>3 = BevelFilter<br>4 = GradientGlowFilter<br>5 = ConvolutionFilter<br>6 = ColorMatrixFilter<br>7 = GradientBevelFilter|
 |DropShadowFilter|If FilterID = 0, DROPSHADOWFILTER|ドロップシャドウフィルター|
 |BlurFilter|If FilterID = 1, BLURFILTER|ブラーフィルター|
 |GlowFilter|If FilterID = 2, GLOWFILTER|グローフィルター|

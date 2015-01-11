@@ -50,7 +50,7 @@ CharacterId は、新しいキャラクタを追加しようとする時にの�
 |フィールド|型|コメント|
 | --- | --- | --- |
 |Header|[RECORDHEADER](SWFの構造要約_タグのフォーマット)|タグタイプ = 26|
-|PlaceFlagHasClipActions|[UB](基本的なデータ型_ビット値)[1]|SWF 5 以降: クリップアクション有り = 1 (スプライトキャラクタのみ)&br;他の場合: 常に 0|
+|PlaceFlagHasClipActions|[UB](基本的なデータ型_ビット値)[1]|SWF 5 以降: クリップアクション有り = 1 (スプライトキャラクタのみ)<br>他の場合: 常に 0|
 |PlaceFlagHasClipDepth|[UB](基本的なデータ型_ビット値)[1]|クリップ depth 有り|
 |PlaceFlagHasName|[UB](基本的なデータ型_ビット値)[1]|name 有り|
 |PlaceFlagHasRatio|[UB](基本的なデータ型_ビット値)[1]|ratio 有り|
@@ -77,7 +77,7 @@ CharacterId は、新しいキャラクタを追加しようとする時にの�
 |Reserved|[UI16](基本的なデータ型_整数型とバイトオーダー)|常に 0|
 |AllEventFlags|[CLIPEVENTFLAGS](表示リスト_表示リストタグ_ClipEventFlags)|クリップアクションで使用される全てのイベント|
 |ClipActionRecords|CLIPACTIONRECORD [1 つ以上]|個々のイベントハンドラ|
-|ClipActionEndFlag|If SWF version <= 5, [UI16](基本的なデータ型_整数型とバイトオーダー)&br;If SWF version >= 6, [UI32](基本的なデータ型_整数型とバイトオーダー)|常に 0|
+|ClipActionEndFlag|If SWF version <= 5, [UI16](基本的なデータ型_整数型とバイトオーダー)<br>If SWF version >= 6, [UI32](基本的なデータ型_整数型とバイトオーダー)|常に 0|
 
 ### CLIPACTIONRECORD [#CLIPACTIONRECORD]
 
@@ -85,7 +85,7 @@ CharacterId は、新しいキャラクタを追加しようとする時にの�
 | --- | --- | --- |
 |EventFlags|[CLIPEVENTFLAGS](表示リスト_表示リストタグ_ClipEventFlags)|このハンドラで適用するイベント|
 |ActionRecordSize|[UI32](基本的なデータ型_整数型とバイトオーダー)|このフィールド以降で次の CLIPACTIONRECORD (または ClipActionEndFlag) までのバイトオフセット|
-|KeyCode|If EventFlags contain ClipEventKeyPress: [UI8](基本的なデータ型_整数型とバイトオーダー)&br;Otherwise absent|トラップするキーコード (DefineButton2 参照)|
+|KeyCode|If EventFlags contain ClipEventKeyPress: [UI8](基本的なデータ型_整数型とバイトオーダー)<br>Otherwise absent|トラップするキーコード (DefineButton2 参照)|
 |Actions|[ACTIONRECORD](アクション_SWF_3_アクションモデル_SWF_3_アクション#ActionRecord) [1 つ以上]|実行するアクション|
 
 ### 移動 [#u331bbd4]

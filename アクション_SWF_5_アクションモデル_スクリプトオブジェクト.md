@@ -81,7 +81,7 @@ ActionDefineFunction は、与えられた名前と本体サイズで関数を�
 |NumParams|UI16|パラメータの数|
 |param 1|STRING|パラメータ名 1|
 |param 2|STRING|パラメータ名 2|
-|・&br;・&br;・|||
+|・<br>・<br>・|||
 |param N|STRING|パラメータ名 N|
 |codeSize|UI16|続くコードのバイト数|
 

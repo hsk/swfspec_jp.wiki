@@ -11,7 +11,7 @@ SWF 9 以降では、 FileAttributes タグの ActionScript3 フィールドに 
 |フィールド|型|コメント|
 | --- | --- | --- |
 |Header|[RECORDHEADER](SWFの構造要約_タグのフォーマット)|タグタイプ = 12|
-|Actions|[ACTIONRECORD](#ActionRecord) [0 個以上]|実行するアクションのリスト&br;(次の ActionRecord 参照)|
+|Actions|[ACTIONRECORD](#ActionRecord) [0 個以上]|実行するアクションのリスト<br>(次の ActionRecord 参照)|
 |ActionEndFlag|[UI8](基本的なデータ型_整数型とバイトオーダー) = 0|常に 0|
 
 ### ACTIONRECORD [#ActionRecord]
@@ -34,7 +34,7 @@ ActionGotoFrame は、 現在のファイル中の指定されたフレームに
 
 |フィールド|型|コメント|
 | --- | --- | --- |
-|ActionGotoFrame|[ACTIONRECORDHEADER](#ActionRecordHeader)|ActionCode = 0x81&br;Length は常に 2|
+|ActionGotoFrame|[ACTIONRECORDHEADER](#ActionRecordHeader)|ActionCode = 0x81<br>Length は常に 2|
 |Frame|[UI16](基本的なデータ型_整数型とバイトオーダー)|フレームインデックス|
 
 
@@ -107,7 +107,7 @@ ActionWaitForFrame は、指定されたフレームで停止する命令です�
 
 |フィールド|型|コメント|
 | --- | --- | --- |
-|ActionWaitForFrame|[ACTIONRECORDHEADER](#ActionRecordHeader)|ActionCode = 0x8A&br;Length は常に 3|
+|ActionWaitForFrame|[ACTIONRECORDHEADER](#ActionRecordHeader)|ActionCode = 0x8A<br>Length は常に 3|
 |Frame|[UI16](基本的なデータ型_整数型とバイトオーダー)|停止するフレーム|
 |SkipCount|[UI8](基本的なデータ型_整数型とバイトオーダー)|フレームがロードされていない時のスキップするアクションの数|
 

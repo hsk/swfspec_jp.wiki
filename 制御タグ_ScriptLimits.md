@@ -18,7 +18,7 @@ ScriptLimits は、 SWF 7 以降で使用可能です。
 | --- | --- | --- |
 |Header|[RECORDHEADER](SWFの構造要約_タグのフォーマット)|タグタイプ = 65|
 |MaxRecursionDepth|[UI16](基本的なデータ型_整数型とバイトオーダー)|再帰の最大の深さ|
-|ScriptTimeoutSeconds|[UI16](基本的なデータ型_整数型とバイトオーダー)|警告ダイアログボックスが表示されるまでの&br;ActionScript の最大実行時間|
+|ScriptTimeoutSeconds|[UI16](基本的なデータ型_整数型とバイトオーダー)|警告ダイアログボックスが表示されるまでの<br>ActionScript の最大実行時間|
 
 ### 移動 [#u331bbd4]
 * 前のページ : [EnableDebugger2](制御タグ_EnableDebugger2)

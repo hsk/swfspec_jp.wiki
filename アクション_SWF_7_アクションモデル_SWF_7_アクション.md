@@ -46,16 +46,16 @@ http://www2u.biglobe.ne.jp/~oz-07ams/prog/ecma262r3/10_Execution_Contexts.html
 |FunctionName|STRING|関数の名前。空の場合匿名|
 |NumParams|UI16|パラメータの数|
 |RegisterCount|UI8|レジスタの割り当て数。最大255。 (0 から 254)|
-|PreloadParentFlag|UB[1]|0 = ___parent__ をレジスタにプリロードしない&br;1 = ___parent__ をレジスタにプリロードする|
-|PreloadRootFlag|UB[1]|0 = ___root__ をレジスタにプリロードしない&br;1 = ___root__ をレジスタにプリロードする|
-|SuppressSuperFlag|UB[1]|0 = __super__ 変数を作る&br;1 = __super__ 変数を作らない|
-|PreloadSuperFlag|UB[1]|0 = __super__ をレジスタにプリロードしない&br;1 = __super__ をレジスタにプリロードする|
-|SuppressArgumentsFlag|UB[1]|0 = __arguments__ 変数を作る&br;1 = __arguments__ 変数を作らない|
-|PreloadArgumentsFlag|UB[1]|0 = __arguments__ をレジスタにプリロードしない&br;1 = __arguments__ をレジスタにプリロードする|
-|SuppressThisFlag|UB[1]|0 = __this__ 変数を作る&br;1 = __this__ 変数を作らない|
-|PreloadThisFlag|UB[1]|0 = __this__ をレジスタにプリロードしない&br;1 = __this__ をレジスタにプリロードする|
+|PreloadParentFlag|UB[1]|0 = ___parent__ をレジスタにプリロードしない<br>1 = ___parent__ をレジスタにプリロードする|
+|PreloadRootFlag|UB[1]|0 = ___root__ をレジスタにプリロードしない<br>1 = ___root__ をレジスタにプリロードする|
+|SuppressSuperFlag|UB[1]|0 = __super__ 変数を作る<br>1 = __super__ 変数を作らない|
+|PreloadSuperFlag|UB[1]|0 = __super__ をレジスタにプリロードしない<br>1 = __super__ をレジスタにプリロードする|
+|SuppressArgumentsFlag|UB[1]|0 = __arguments__ 変数を作る<br>1 = __arguments__ 変数を作らない|
+|PreloadArgumentsFlag|UB[1]|0 = __arguments__ をレジスタにプリロードしない<br>1 = __arguments__ をレジスタにプリロードする|
+|SuppressThisFlag|UB[1]|0 = __this__ 変数を作る<br>1 = __this__ 変数を作らない|
+|PreloadThisFlag|UB[1]|0 = __this__ をレジスタにプリロードしない<br>1 = __this__ をレジスタにプリロードする|
 |Reserved|UB[7]|常に 0|
-|PreloadGlobalFlag|UB[1]|0 = ___global__ をレジスタにプリロードしない&br;1 = ___global__ をレジスタにプリロードする|
+|PreloadGlobalFlag|UB[1]|0 = ___global__ をレジスタにプリロードしない<br>1 = ___global__ をレジスタにプリロードする|
 |Parameters|REGISTERPARAM[NumParams]|下記 REGISTERPARAM 参照|
 |codeSize|UI16|続くコードのバイト数|
 

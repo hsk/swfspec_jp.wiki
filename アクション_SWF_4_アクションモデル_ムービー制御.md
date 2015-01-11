@@ -6,11 +6,11 @@ ActionGetURL2 は、 URL からデータを取得します (スタックベー�
 
 |フィールド|型|コメント|
 | --- | --- | --- |
-|ActionGetURL2|ACTIONRECORDHEADER|ActionCode = 0x9A&br;Length は常に 1|
-|SendVarsMethod|UB[2]|0 = None&br;1 = GET&br;2 = POST|
+|ActionGetURL2|ACTIONRECORDHEADER|ActionCode = 0x9A<br>Length は常に 1|
+|SendVarsMethod|UB[2]|0 = None<br>1 = GET<br>2 = POST|
 |Reserved|UB[4]|常に 0|
-|LoadTargetFlag|UB[1]|0 = ターゲットはブラウザのウインドウ&br;1 = ターゲットはスプライトへのパス|
-|LoadVariablesFlag|UB[1]|0 = ロードする内容は変数でない&br;1 = ロードする内容は変数|
+|LoadTargetFlag|UB[1]|0 = ターゲットはブラウザのウインドウ<br>1 = ターゲットはスプライトへのパス|
+|LoadVariablesFlag|UB[1]|0 = ロードする内容は変数でない<br>1 = ロードする内容は変数|
 
 ActionGetURL2 は次のことを行います。
 
@@ -44,7 +44,7 @@ ActionGotoFrame2 は、 フレームに移動します (スタックベース版
 |ActionGotoFrame2|ACTIONRECORDHEADER|ActionCode = 0x9F|
 |Reserved|UB[6]|常に 0|
 |SceneBiasFlag|UB[1]|シーンバイアスフラグ|
-|Play flag|UB[1]|0 = フレームに移動した後停止&br;1 = フレームに移動した後再生|
+|Play flag|UB[1]|0 = フレームに移動した後停止<br>1 = フレームに移動した後再生|
 |SceneBias|If SceneBiasFlag = 1, UI16|スタックの引数により指定されたフレームに追加する数|
 
 ActionGotoFrame2 は次のことを行います。
@@ -189,7 +189,7 @@ ActionWaitForFrame2 は、フレームのロード完了を待ちます (スタ�
 
 |フィールド|型|コメント|
 | --- | --- | --- |
-|ActionWaitForFrame2|ACTIONRECORDHEADER|ActionCode = 0x8D&br;Length は常に 1|
+|ActionWaitForFrame2|ACTIONRECORDHEADER|ActionCode = 0x8D<br>Length は常に 1|
 |SkipCount|UI8|スキップするアクションの数|
 
 ActionWaitForFrame2 は、次のことを行います。

@@ -15,16 +15,16 @@ SWF 5 以前は、 CLIPEVENTFLAGS は 2 バイトで構成され、 SWF 6 以降
 |ClipEventUnload|[UB](基本的なデータ型_ビット値)[1]|Clip unload イベント|
 |ClipEventEnterFrame|[UB](基本的なデータ型_ビット値)[1]|Frame イベント|
 |ClipEventLoad|[UB](基本的なデータ型_ビット値)[1]|Clip load イベント|
-|ClipEventDragOver|[UB](基本的なデータ型_ビット値)[1]|SWF 6 以降: mouse drag over イベント&br;他の場合: 常に 0|
-|ClipEventRollOut|[UB](基本的なデータ型_ビット値)[1]|SWF 6 以降: mouse rollout イベント&br;他の場合: 常に 0|
-|ClipEventRollOver|[UB](基本的なデータ型_ビット値)[1]|SWF 6 以降: mouse rollover イベント&br;他の場合: 常に 0|
-|ClipEventReleaseOutside|[UB](基本的なデータ型_ビット値)[1]|SWF 6 以降: mouse release outside イベント&br;他の場合: 常に 0|
-|ClipEventRelease|[UB](基本的なデータ型_ビット値)[1]|SWF 6 以降: mouse release inside イベント&br;他の場合: 常に 0|
-|ClipEventPress|[UB](基本的なデータ型_ビット値)[1]|SWF 6 以降: mouse press イベント&br;他の場合: 常に 0|
-|ClipEventInitialize|[UB](基本的なデータ型_ビット値)[1]|SWF 6 以降: initialize イベント&br;他の場合: 常に 0|
+|ClipEventDragOver|[UB](基本的なデータ型_ビット値)[1]|SWF 6 以降: mouse drag over イベント<br>他の場合: 常に 0|
+|ClipEventRollOut|[UB](基本的なデータ型_ビット値)[1]|SWF 6 以降: mouse rollout イベント<br>他の場合: 常に 0|
+|ClipEventRollOver|[UB](基本的なデータ型_ビット値)[1]|SWF 6 以降: mouse rollover イベント<br>他の場合: 常に 0|
+|ClipEventReleaseOutside|[UB](基本的なデータ型_ビット値)[1]|SWF 6 以降: mouse release outside イベント<br>他の場合: 常に 0|
+|ClipEventRelease|[UB](基本的なデータ型_ビット値)[1]|SWF 6 以降: mouse release inside イベント<br>他の場合: 常に 0|
+|ClipEventPress|[UB](基本的なデータ型_ビット値)[1]|SWF 6 以降: mouse press イベント<br>他の場合: 常に 0|
+|ClipEventInitialize|[UB](基本的なデータ型_ビット値)[1]|SWF 6 以降: initialize イベント<br>他の場合: 常に 0|
 |ClipEventData|[UB](基本的なデータ型_ビット値)[1]|Data received イベント|
 |Reserved|If SWF version >= 6, [UB](基本的なデータ型_ビット値)[5]|常に 0|
-|ClipEventConstruct|If SWF version >= 6, [UB](基本的なデータ型_ビット値)[1]|SWF 7 以降: construct イベント&br;他の場合: 常に 0|
+|ClipEventConstruct|If SWF version >= 6, [UB](基本的なデータ型_ビット値)[1]|SWF 7 以降: construct イベント<br>他の場合: 常に 0|
 |ClipEventKeyPress|If SWF version >= 6, [UB](基本的なデータ型_ビット値)[1]|Key press イベント:|
 |ClipEventDragOut|If SWF version >= 6, [UB](基本的なデータ型_ビット値)[1]|Mouse drag out イベント|
 |Reserved|If SWF version >= 6, [UB](基本的なデータ型_ビット値)[8]|常に 0|
