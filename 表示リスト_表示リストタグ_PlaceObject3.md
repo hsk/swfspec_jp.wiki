@@ -18,6 +18,7 @@ PlaceFlagHasCharacter と PlaceFlagHasImage の両方が定義されている時
 
 * アルファ合成時のブレンドモードには、次のようなものが使用できます。
 |Add|Layer|
+| --- | --- |
 |Alpha|Lighten|
 |Darken|Overlay|
 |Difference|Multiply|
@@ -27,6 +28,7 @@ PlaceFlagHasCharacter と PlaceFlagHasImage の両方が定義されている時
 
 * 表示オブジェクトに適用できるフィルタには次のようなものがあります。フィルタの追加と共に、表示オブジェクトはビットマップキャッシュされます。
 |Bevel|Drop shadow|
+| --- | --- |
 |Blur|Glow|
 |Color matrix|Gradient bevel|
 |Convolution|Gradient glow|

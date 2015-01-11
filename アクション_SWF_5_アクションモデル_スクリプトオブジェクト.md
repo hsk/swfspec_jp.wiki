@@ -185,9 +185,9 @@ ActionEnumerate は、 ActionScript の __for .. in__ 文の実装に使われ�
 ```
 
 __リンク__
-    * ''Under Translation of ECMA-262 3rd Edition''
+* ''Under Translation of ECMA-262 3rd Edition''
 http://www2u.biglobe.ne.jp/~oz-07ams/prog/ecma262r3/
-        * ''8 型 (Types)''
+    * ''8 型 (Types)''
 http://www2u.biglobe.ne.jp/~oz-07ams/prog/ecma262r3/8_Types.html#section-8.6
 
 |フィールド|型|コメント|
