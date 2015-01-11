@@ -7,6 +7,7 @@
 
 ### SWF ファイルの構造 [#id150bac]
 |Header|[FileAttributes](制御タグ_FileAttributes) タグ|Tag|Tag|Tag|....|[End](制御タグ_End) Tag|
+| --- | --- | --- | --- | --- | --- | --- |
 
 ### 移動 [#rcbfca19]
 * 前のページ : [SWF ヘッダ](SWFの構造要約_SWF_ヘッダ)
