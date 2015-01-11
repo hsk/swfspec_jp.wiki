@@ -1,6 +1,6 @@
-## スタック操作 
+## スタック操作 [#ae234506]
 
-### ActionBitAnd 
+### ActionBitAnd [#ActionBitAnd]
 
 ActionBitAnd は 2 つの数値をスタックからポップし、ビットごとの AND を計算して、結果を S32 型の数値としてスタックにプッシュします。
 引数は、 AND を実行する前に 32 ビットの符号なし整数に変換されます。
@@ -15,7 +15,7 @@ ActionBitAnd は次のことを行います。
 1. arg1 と arg2 をスタックからポップする
 1. 結果をスタックにプッシュする
 
-### ActionBitLShift 
+### ActionBitLShift [#ActionBitLShift]
 
 ActionBitLShift はシフト回数 arg 、 値 value の順にスタックからポップし、
 value は 32 ビットの符号付き整数に変換、arg の下位 5 ビットのみがシフト回数として使用されます。
@@ -31,7 +31,7 @@ ActionBitLShift は次のことを行います。
 1. arg, value の順にスタックからポップする
 1. 結果をスタックにプッシュする
 
-### ActionBitOr 
+### ActionBitOr [#ActionBitOr]
 
 ActionBitOr は 2 つの数値をスタックからポップし、ビットごとの OR を計算して、結果を S32 型の数値としてスタックにプッシュします。
 引数は、 OR を実行する前に 32 ビットの符号なし整数に変換されます。
@@ -46,7 +46,7 @@ ActionBitOr は次のことを行います。
 1. arg1 と arg2 をスタックからポップする
 1. 結果をスタックにプッシュする
 
-### ActionBitRShift 
+### ActionBitRShift [#ActionBitRShift]
 
 ActionBitRShift はシフト回数 arg 、 値 value の順にスタックからポップし、
 value は 32 ビットの符号付き整数に変換、arg の下位 5 ビットのみがシフト回数として使用されます。
@@ -63,7 +63,7 @@ ActionBitRShift は次のことを行います。
 1. 値をスタックからポップする
 1. 結果をスタックにプッシュする
 
-### ActionBitURShift 
+### ActionBitURShift [#ActionBitURShift]
 
 ActionBitURShift はシフト回数 arg と、値 value をスタックからポップします。
 値は 32 ビット符号付き整数に変換され、シフト回数は下位 5 ビットのみが使われます。
@@ -80,7 +80,7 @@ ActionBitURShift は次のことを行います。
 1. 値をスタックからポップする
 1. 結果をスタックにプッシュする
 
-### ActionBitXor 
+### ActionBitXor [#ActionBitXor]
 
 ActionBitXor は 2 つの値をスタックからポップし、ビットごとの XOR を実行した後、結果を S32 型の数値としてスタックにプッシュします。
 引数は XOR の実行前に 32 ビットの符号なし整数に変換されます。
@@ -95,7 +95,7 @@ ActionBitXor は次のことを行います。
 1. arg1 、 arg2 をスタックからポップする
 1. 結果をスタックにプッシュする
 
-### ActionDecrement 
+### ActionDecrement [#ActionDecrement]
 
 ActionDecrement はスタックから値をポップし、それを数値型に変換した後、 
 1 デクリメントした結果をスタックにプッシュします。
@@ -109,7 +109,7 @@ ActionDecrement は次のことを行います。
 1. 数値をスタックからポップする
 1. 結果をスタックにプッシュする
 
-### ActionIncrement 
+### ActionIncrement [#ActionIncrement]
 
 ActionIncrement はスタックから値をポップし、それを数値型に変換した後、 
 1 インクリメントした結果をスタックにプッシュします。
@@ -123,12 +123,12 @@ ActionIncrement は次のことを行います。
 1. 数値をスタックからポップする
 1. 結果をスタックにプッシュする
 
-### ActionPush (拡張版) 
+### ActionPush (拡張版) [#ActionPush]
 
 SWF 5 では、 8 つの新しいデータ型が追加されました。
 詳しくは [ActionPush](アクション_SWF_4_アクションモデル_スタック操作#ActionPush) をご覧ください。
 
-### ActionPushDuplicate 
+### ActionPushDuplicate [#ActionPushDuplicate]
 
 ActionPushDuplicate は、スタックの最上段にあるものを複製してスタックにプッシュします。
 
@@ -136,7 +136,7 @@ ActionPushDuplicate は、スタックの最上段にあるものを複製して
 | --- | --- | --- |
 |ActionPushDuplicate|ACTIONRECORDHEADER|ActionCode = 0x4C|
 
-### ActionReturn 
+### ActionReturn [#ActionReturn]
 
 ActionReturn は戻り値としてスタック上にプッシュされた値を返します。
 戻り値が不正な値の場合は破棄されます。
@@ -149,7 +149,7 @@ ActionReturn は次のことを行います。
 
 1. 値をスタックからポップする
 
-### ActionStackSwap 
+### ActionStackSwap [#ActionStackSwap]
 
 ActionStackSwap は、スタック最上段にある 2 つの ScriptAtoms を入れ替えます。
 
@@ -162,7 +162,7 @@ ActionStackSwap は次のことを行います。
 1. Item1, Item2 の順でスタックからポップする
 1. Item2, Item1 の順でスタックにプッシュする
 
-### ActionStoreRegister 
+### ActionStoreRegister [#ActionStoreRegister]
 
 ActionStoreRegister はスタックの次のオブジェクトを読み込み (ポップしない) 、 4 つのうち 1 つのレジスタに保存します。
 ActionDefineFunction2 が使われている場合、 256 個のレジスタが使用可能になります。
@@ -174,6 +174,6 @@ ActionDefineFunction2 が使われている場合、 256 個のレジスタが�
 
 ActionStoreRegister は、タグ内の RegisterNumber フィールドによりレジスタ番号を決定します。
 
-### 移動 
+### 移動 [#u331bbd4]
 * 前のページ : [数学](アクション_SWF_5_アクションモデル_数学)
 * 次のページ : [SWF 6 アクションモデル](アクション_SWF_6_アクションモデル)

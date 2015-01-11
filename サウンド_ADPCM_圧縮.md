@@ -1,13 +1,13 @@
-## ADPCM 圧縮 
+## ADPCM 圧縮 [#ne45ef14]
 
-### ADPCMSOUNDDATA 
+### ADPCMSOUNDDATA [#ADPCMSOUNDDATA]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
 |AdpcmCodeSize|UB[2]<br>0 = 2 bits/sample<br>1 = 3 bits/sample<br>2 = 4 bits/sample<br>3 = 5 bits/sample|Bits per ADPCM code less 2.<br>The actual size of each code is<br>AdpcmCodeSize + 2.|
 |AdpcmPackets|If SoundType = mono,<br>ADPCMMONOPACKET<br>[one or more]<br>If SoundType = stereo,<br>ADPCMSTEREOPACKET<br>[one or more]|Array of ADPCMPACKETs.|
 
-### ADPCMMONOPACKET 
+### ADPCMMONOPACKET [#ADPCMMONOPACKET]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -15,7 +15,7 @@
 |InitialIndex|UB[6]|Initial index into the<br>ADPCM StepSizeTable.|
 |AdpcmCodeData|UB[4095 *<br>(AdpcmCodeSize+2)]|4095 ADPCM codes.<br>Each sample is<br>(AdpcmCodeSize + 2) bits.|
 
-### ADPCMSTEREOPACKET 
+### ADPCMSTEREOPACKET [#ADPCMSTEREOPACKET]
 
 |フィールド|型|コメント|
 | --- | --- | --- |

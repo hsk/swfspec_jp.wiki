@@ -1,4 +1,4 @@
-## SWF 6 アクション 
+## SWF 6 アクション [#o6cdb9d4]
 
 SWF 6 では、次のアクションが使用可能です。
 
@@ -9,7 +9,7 @@ SWF 6 では、次のアクションが使用可能です。
 * [ActionGreater](#ActionGreater)
 * [ActionStringGreater](#ActionStringGreater)
 
-### DoInitAction 
+### DoInitAction [#DoInitAction]
 
 DoInitAction は、 [DoAction](アクション_SWF_3_アクションモデル#DoAction) タグと似ています。
 これは、実行するための一連のバイトコードを定義します。
@@ -45,7 +45,7 @@ DoInitAction に含まれるアクションは、それらの実行前に発生�
 |Actions|[ACTIONRECORD](アクション_SWF_3_アクションモデル_SWF_3_アクション#ActionRecord)[0 以上]|実行するアクションのリスト|
 |ActionEndFlag|[UI8](基本的なデータ型_整数型とバイトオーダー)|常に 0|
 
-### ActionInstanceOf 
+### ActionInstanceOf [#ActionInstanceOf]
 
 ActionInstanceOf は、 ActionScript の instanceof() 演算子を実装します。
 これは Boolean 値を返す演算子で、左オペランド (通常、オブジェクト) が、右オペランドに渡したコンストラクタ関数で表されるクラスのインスタンスであるかどうかを示します。
@@ -63,7 +63,7 @@ ActionInstanceOf は、次のことを行います。
 1. ''obj'' が、 ''constr'' のインスタンスかどうか判定する
 1. 戻り値 (ブール値) をスタックにプッシュする
 
-### ActionEnumerate2 
+### ActionEnumerate2 [#ActionEnumerate2]
 
 ActionEnumerate2 は [ActionEnumerate](アクション_SWF_5_アクションモデル_スクリプトオブジェクト#ActionEnumerate) と似ていますが、引数を String 型のオブジェクト名で渡す代わりに、スタック上にオブジェクトの型を入れて渡します。
 
@@ -82,7 +82,7 @@ ActionEnumerate2 は、次のことを行います。
 スロット名の配列の順番は未定義。
 ```
 
-### ActionStrictEquals 
+### ActionStrictEquals [#ActionStrictEquals]
 
 ActionStrictEquals は [ActionEquals2](アクション_SWF_5_アクションモデル_スクリプトオブジェクト#ActionEquals2) と似ていますが、
 引数の型を考慮した等価判定を行います。
@@ -97,7 +97,7 @@ ActionStrictEquals は、次のことを行います。
 1. arg1 と arg2 をスタックからポップする
 1. スタックに Boolean 型の戻り値を 1 つプッシュする
 
-### ActionGreater 
+### ActionGreater [#ActionGreater]
 
 ActionGreater は、 [ActionLess2](アクション_SWF_5_アクションモデル_数学#ActionLess2) と逆のことを行います。
 以前は、引数をプッシュする順番を入れ替えて [ActionLess](アクション_SWF_4_アクションモデル_数値比較#ActionLess), [ActionNot](アクション_SWF_4_アクションモデル_論理演算#ActionNot) と実行することでエミュレートしていたので ActionGreater はありませんでした。
@@ -113,7 +113,7 @@ ActionGreater は、次のことを行います。
 1. arg2 > arg1 で比較する
 1. スタックに Boolean 型の戻り値を 1 つプッシュする
 
-### ActionStringGreater 
+### ActionStringGreater [#ActionStringGreater]
 
 ActionStringGreater は、 [ActionStringLess](アクション_SWF_4_アクションモデル_文字列操作#ActionStringLess) と逆のことを行います。
 このアクションコードは、 ActionGreater と同じ理由で追加されました。 
@@ -128,6 +128,6 @@ ActionStringGreater は、次のことを行います。
 1. バイトごとに arg2 > arg1 で比較する
 1. スタックに Boolean 型の戻り値を 1 つプッシュする
 
-### 移動 
+### 移動 [#u331bbd4]
 * 前のページ : [SWF 6 アクションモデル](アクション_SWF_6_アクションモデル)
 * 次のページ : [SWF 7 アクションモデル](アクション_SWF_7_アクションモデル)

@@ -1,6 +1,6 @@
-## スクリプトオブジェクト 
+## スクリプトオブジェクト [#aadc7a7d]
 
-### ActionCallFunction 
+### ActionCallFunction [#ActionCallFunction]
 
 ActionCallFunction は、関数を実行します。
 これには ActionScript の組み込み関数 (parseInt のような) と、ユーザ定義関数、ネイティブ関数が含まれます。
@@ -23,7 +23,7 @@ __undefined__ の戻り値はスタックから取り除かれる必要があり
 全ての呼び出しアクション (ActionCallMethod, ActionNewMethod, ActionNewObject, ActionCallFunction) と初期化アクション (ActionInitObject, ActionInitArray) は、引数が逆の順序でスタックに積まれます。右端の引数が最初に詰まれ、左端の引数が最後に積まれます。
 これにより、引数の使用時には順序通りにポップされます。
 
-### ActionCallMethod 
+### ActionCallMethod [#ActionCallMethod]
 
 ActionCallMethod は ActionNewMethod のように、メソッド (関数) をスタックにプッシュします。
 
@@ -52,7 +52,7 @@ __undefined__ の戻り値はスタックから取り除かれる必要があり
 これにより、引数の使用時には順序通りにポップされます。
 
 
-### ActionConstantPool 
+### ActionConstantPool [#ActionConstantPool]
 
 ActionConstantPool は、新しいコンスタントプールを作成します。
 古いコンスタントプールが存在する時は上書きされます。
@@ -64,7 +64,7 @@ ActionConstantPool は、新しいコンスタントプールを作成します�
 |ConstantPool|STRING[Count]|文字列定数|
 
 
-### ActionDefineFunction 
+### ActionDefineFunction [#ActionDefineFunction]
 
 ```
 (注)
@@ -117,7 +117,7 @@ function Circle(radius) {
 }
 ```
 
-### ActionDefineLocal 
+### ActionDefineLocal [#ActionDefineLocal]
 
 ActionDefineLocal は、ローカル変数の定義と値の設定を行います。
 変数が既に存在する場合は、新しいもので置き換えられます。
@@ -131,7 +131,7 @@ ActionDefineLocal は次のことを行います。
 1. 値 (value) をスタックからポップする
 1. 名前 (name) をスタックからポップする
 
-### ActionDefineLocal2 
+### ActionDefineLocal2 [#ActionDefineLocal2]
 
 ActionDefineLocal2 は、ローカル変数を定義しますが値をセットしません。
 変数が既に存在する場合は何も行いません。
@@ -145,7 +145,7 @@ ActionDefineLocal2 は次のことを行います。
 
 1. 名前 (name) をスタックからポップする
 
-### ActionDelete 
+### ActionDelete [#ActionDelete]
 
 ActionDelete は名前付きのプロパティを ScriptObject から削除します。
 
@@ -158,7 +158,7 @@ ActionDelete は次のことを行います
 1. 削除するプロパティの名前をスタックからポップする
 1. プロパティを削除するオブジェクトをスタックからポップする
 
-### ActionDelete2 
+### ActionDelete2 [#ActionDelete2]
 
 ActionDelete2 は名前付きのプロパティを削除します。
 Flash Player は最初、現在のスコープでプロパティを探します。
@@ -172,7 +172,7 @@ ActionDelete2 は次のことを行います
 
 1. 削除するプロパティの名前をスタックからポップする
 
-### ActionEnumerate 
+### ActionEnumerate [#ActionEnumerate]
 
 ActionEnumerate は、 ActionScript オブジェクトの全ての &quot;スロット&quot; の名前を取得します。
 オブジェクト __obj__ の、全ての名前を表す記号を __X__ とすると、 __obj.X__ のような形式で表されるものを検索します。
@@ -205,7 +205,7 @@ ActionEnumerate は次のことを行います。
 プッシュする順番は未定義です。
 ```
 
-### ActionEquals2 
+### ActionEquals2 [#ActionEquals2]
 
 ActionEquals2 は ActionEquals と似ていますが、 ActionEquals2 は型を区別します。
 等価比較アルゴリズムは [ECMA-262](http:__www.ecma-international.org_publications_standards_ecma-262.htm) Section 11.9.3 を使用します。
@@ -220,7 +220,7 @@ ActionEquals2 は次のことを行います。
 1. arg2 をスタックからポップする
 1. 戻り値をスタックにプッシュする
 
-### ActionGetMember 
+### ActionGetMember [#ActionGetMember]
 
 ActionGetMember は、名前付きプロパティをオブジェクトから検索し、そのプロパティの値をスタックにプッシュします。
 
@@ -256,7 +256,7 @@ trace (x.length);
 この例の変数 x には、プリミティブ文字列 &quot;Hello&quot; が代入されています。
 x は、 String 型のラッパーオブジェクトに一時的にラップされ、その上で length プロパティを取得します。
 
-### ActionInitArray 
+### ActionInitArray [#ActionInitArray]
 
 ActionInitArray は ActionInitObject と同様に、 ScriptObject 内の配列の初期化を行います。
 新しく作成されたオブジェクトはスタックにプッシュされます。
@@ -280,7 +280,7 @@ ActionInitArray は次のことを行います。
 全ての呼び出しアクション (ActionCallMethod, ActionNewMethod, ActionNewObject, ActionCallFunction) と初期化アクション (ActionInitObject, ActionInitArray) は、引数が逆の順序でスタックに積まれます。右端の引数が最初に詰まれ、左端の引数が最後に積まれます。
 これにより、引数の使用時には順序通りにポップされます。
 
-### ActionInitObject 
+### ActionInitObject [#ActionInitObject]
 
 ActionInitObject は ActionInitArray と同じようにオブジェクトを初期化します。
 新しく作成されたオブジェクトはスタックにプッシュされます。
@@ -305,7 +305,7 @@ ActionInitObject は次のことを行います。
 全ての呼び出しアクション (ActionCallMethod, ActionNewMethod, ActionNewObject, ActionCallFunction) と初期化アクション (ActionInitObject, ActionInitArray) は、引数が逆の順序でスタックに積まれます。右端の引数が最初に詰まれ、左端の引数が最後に積まれます。
 これにより、引数の使用時には順序通りにポップされます。
 
-### ActionNewMethod 
+### ActionNewMethod [#ActionNewMethod]
 
 ActionNewMethod は、新しいオブジェクトを作成するためにコンストラクタ関数を呼び出します。
 新しいオブジェクトが作成され、コンストラクタ関数に __this__ キーワードが渡されます。
@@ -332,7 +332,7 @@ ActionNewMethod は次のことを行います。
 全ての呼び出しアクション (ActionCallMethod, ActionNewMethod, ActionNewObject, ActionCallFunction) と初期化アクション (ActionInitObject, ActionInitArray) は、引数が逆の順序でスタックに積まれます。右端の引数が最初に詰まれ、左端の引数が最後に積まれます。
 これにより、引数の使用時には順序通りにポップされます。
 
-### ActionNewObject 
+### ActionNewObject [#ActionNewObject]
 
 ActionNewObject は、コンストラクタ関数を呼び出します。
 新しいオブジェクトが作成され、コンストラクタ関数に __this__ キーワードが渡されます。
@@ -357,7 +357,7 @@ ActionNewObject は次のことを行います。
 全ての呼び出しアクション (ActionCallMethod, ActionNewMethod, ActionNewObject, ActionCallFunction) と初期化アクション (ActionInitObject, ActionInitArray) は、引数が逆の順序でスタックに積まれます。右端の引数が最初に詰まれ、左端の引数が最後に積まれます。
 これにより、引数の使用時には順序通りにポップされます。
 
-### ActionSetMember 
+### ActionSetMember [#ActionSetMember]
 
 ActionSetMember はオブジェクトのプロパティをセットします。
 プロパティが存在していなかった場合は、新しく作成されます。
@@ -373,7 +373,7 @@ ActionSetMember は次のことを行います。
 1. オブジェクト名をスタックからポップする
 1. オブジェクトをスタックからポップする
 
-### ActionTargetPath 
+### ActionTargetPath [#ActionTargetPath]
 
 ActionTargetPath は、指定されたオブジェクトのターゲットパスをスタックにプッシュします。
 スタック上のオブジェクトの型が MovieClip の場合、オブジェクトのターゲットパスはドット区切りの表記でスタックにプッシュされます。
@@ -388,7 +388,7 @@ ActionTargetPath は次のことを行います。
 1. オブジェクトをスタックからポップする
 1. ターゲットパスをスタックにプッシュする
 
-### ActionWith 
+### ActionWith [#ActionWith]
 
 スクリプトの with ブロックを定義します。
 
@@ -408,6 +408,6 @@ with の深さが最大の深さを上回っている場合、 Size バイトの
 1. ActionWith タグの後ろの Size バイトのアクションコードを with ブロックの本体とする
 1. with ブロックをスコープチェーンに追加する
 
-### 移動 
+### 移動 [#u331bbd4]
 * 前のページ : [SWF 5 アクション](アクション_SWF_5_アクションモデル_SWF_5_アクション)
 * 次のページ : [型](アクション_SWF_5_アクションモデル_型)

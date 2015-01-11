@@ -1,9 +1,9 @@
-## ClipEventFlags 
+## ClipEventFlags [#b855efc2]
 
 CLIPEVENTFLAGS シーケンスは、スプライトに適用するイベントハンドラのタイプを指定します。
 SWF 5 以前は、 CLIPEVENTFLAGS は 2 バイトで構成され、 SWF 6 以降では 4 バイトで構成されます。
 
-### CLIPEVENTFLAGS 
+### CLIPEVENTFLAGS [#b9486589]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -36,6 +36,6 @@ KeyDown と KeyUp イベントでは押されたキーを識別しません。�
 
 KeyPress イベントでは、KeyDown ・ KeyUp イベントと違って、押されたキーもしくは ASCII 文字を特定します (CLIPACTIONRECORD、BUTTONCONDACTION 参照)。
 
-### 移動 
+### 移動 [#u331bbd4]
 * 前のページ : [PlaceObject3](表示リスト_表示リストタグ_PlaceObject3)
 * 次のページ : [RemoveObject](表示リスト_表示リストタグ_RemoveObject)

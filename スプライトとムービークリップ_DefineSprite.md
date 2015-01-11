@@ -1,6 +1,6 @@
-## DefineSprite 
+## DefineSprite [#na97e4dd]
 
-### DefineSprite 
+### DefineSprite [#DefineSprite]
 
 |フィールド|型|コメント|
 | --- | --- | --- |

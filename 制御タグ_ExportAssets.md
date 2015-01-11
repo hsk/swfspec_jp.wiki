@@ -1,4 +1,4 @@
-## ExportAssets 
+## ExportAssets [#q22e7fd6]
 
 ExportAssets タグは、 SWF ファイルの一部が他の SWF ファイルからインポート可能であることを示します ([ImportAssets](制御タグ_ImportAssets) 参照)。
 例えば、ある SWF ファイルに埋め込まれたカスタムフォントの Font キャラクタをエクスポートして、同じ Web サイト上の 10 個の SWF ファイル間で共有するというようなことができます。
@@ -9,7 +9,7 @@ ExportAssets タグの中のキャラクタ ID に同じ値のものが 2 回以
 
 ExportAssets は SWF 5 以降で使用可能です。
 
-### ExportAssets 
+### ExportAssets [#s9751d07]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -21,6 +21,6 @@ ExportAssets は SWF 5 以降で使用可能です。
 |TagN|[UI16](基本的なデータ型_整数型とバイトオーダー)|エクスポートする最後のキャラクタの ID|
 |NameN|[STRING](基本的なデータ型_文字列の値)|エクスポートする最後のキャラクタの識別子|
 
-### 移動 
+### 移動 [#u331bbd4]
 * 前のページ : [End](制御タグ_End)
 * 次のページ : [ImportAssets](制御タグ_ImportAssets)

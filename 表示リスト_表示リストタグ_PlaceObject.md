@@ -1,4 +1,4 @@
-## PlaceObject 
+## PlaceObject [#b72ee706]
 
 PlaceObject タグは、キャラクタを表示リストに追加します。
 CharacterId によって追加するキャラクタを特定します。
@@ -14,7 +14,7 @@ PlaceObject は、 SWF 3 以降のバージョンでは滅多に使われるこ�
 これは、 PlaceObject2 と PlaceObject3 に置き換えられました。
 ```
 
-### PlaceObject 
+### PlaceObject [#n9fe2ee9]
 |フィールド|型|コメント|
 | --- | --- | --- |
 |Header|[RECORDHEADER](SWFの構造要約_タグのフォーマット)|タグタイプ = 4|
@@ -23,6 +23,6 @@ PlaceObject は、 SWF 3 以降のバージョンでは滅多に使われるこ�
 |Matrix|[MATRIX](基本的なデータ型_MATRIX_レコード)|変形行列データ|
 |ColorTransform (オプション)|[CXFORM](基本的なデータ型_色変換レコード)|色変換データ|
 
-### 移動 
+### 移動 [#u331bbd4]
 * 前のページ : [表示リストタグ](表示リスト_表示リストタグ)
 * 次のページ : [PlaceObject2](表示リスト_表示リストタグ_PlaceObject2)

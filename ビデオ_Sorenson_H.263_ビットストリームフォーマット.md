@@ -1,6 +1,6 @@
-## Sorenson H.263 Bitstream Format 
+## Sorenson H.263 Bitstream Format [#g762b2c6]
 
-### H263VIDEOPACKET 
+### H263VIDEOPACKET [#H263VIDEOPACKET]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -20,9 +20,9 @@
 |PictureStuffing|varies|See H.263 5.1.13|
 
 
-## Macro block 
+## Macro block [#u1ef1aec]
 
-### MACROBLOCK 
+### MACROBLOCK [#MACROBLOCK]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -35,7 +35,7 @@
 |BlockData|BLOCKDATA[6]|See H.263 5.4<br>Four luminance blocks followed<br>by two chrominance blocks|
 
 
-### Block data 
+### Block data [#nc248b0e]
 
 |7-bit LEVELs||||11-bit LEVELs|||
 | --- | --- | --- | --- | --- | --- | --- |
@@ -52,6 +52,6 @@
 |.|.|.||.|.|.|
 |125|63|0111 111||2045|1023|0111 1111 111|
 
-### 移動 
+### 移動 [#u331bbd4]
 * 前のページ : [[ビデオ]]
 * 次のページ : [Screen Video ビットストリームフォーマット](ビデオ_Screen_Video_ビットストリームフォーマット)

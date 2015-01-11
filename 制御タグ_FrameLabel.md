@@ -1,10 +1,10 @@
-## FrameLabel 
+## FrameLabel [#zeee9f1e]
 
 FrameLabel タグは、現在のフレームに名前を付与します。
 ActionGoToLabel で、フレームを特定するためにこの名前を使用します。
 SWF 3 以降で使用可能です。
 
-### FrameLabel 
+### FrameLabel [#g6b776ab]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -18,7 +18,7 @@ SWF 6 以降では、FrameLabel タグの __名前付きアンカー__ の拡張
 名前付きアンカーを作成する時は、アンカー名の終端 null バイトの後に、null でないバイトを挿入します。
 これは SWF 6 以降で使用可能です。
 
-### NamedAnchor 
+### NamedAnchor [#p85b5e71]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -27,6 +27,6 @@ SWF 6 以降では、FrameLabel タグの __名前付きアンカー__ の拡張
 |Named Anchor flag|[UI8](基本的なデータ型_整数型とバイトオーダー)|常に 1|
 
 
-### 移動 
+### 移動 [#u331bbd4]
 * 前のページ : [SetBackgroundColor](制御タグ_SetBackgroundColor)
 * 次のページ : [Protect](制御タグ_Protect)

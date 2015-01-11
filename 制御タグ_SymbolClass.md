@@ -1,4 +1,4 @@
-## SymbolClass 
+## SymbolClass [#n3e63162]
 
 SymbolClass タグは、 SWF ファイル内のシンボルと ActionScript 3.0 クラスとの紐付けに使用されます。
 これは、ExportAssets タグの ActionScript 3.0 版です。
@@ -11,7 +11,7 @@ SymbolClass タグ内のクラス一覧は、他の SWF ファイルで使うこ
 例えば、ある SWF ファイルに埋め込まれたカスタムフォントの Font クラスをエクスポートして、同じ Web サイト上の 10 個の SWF ファイル間で共有するというようなことができます。
 
 
-### SymbolClass 
+### SymbolClass [#yafccf3f]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -23,6 +23,6 @@ SymbolClass タグ内のクラス一覧は、他の SWF ファイルで使うこ
 |TagN|[UI16](基本的なデータ型_整数型とバイトオーダー)|シンボル N のタグ ID|
 |NameN|[STRING](基本的なデータ型_文字列の値)|シンボル N の fully-qualified なクラス名|
 
-### 移動 
+### 移動 [#u331bbd4]
 * 前のページ : [ImportAssets2](制御タグ_ImportAssets2)
 * 次のページ : [Metadata](制御タグ_Metadata)

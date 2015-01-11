@@ -1,4 +1,4 @@
-## PlaceObject3 
+## PlaceObject3 [#PlaceObject3]
 
 PlaceObject3 タグは、PlaceObject2 タグの機能を拡張したものです。
 PlaceObject3 では、次の機能が新しく追加されました。
@@ -36,7 +36,7 @@ PlaceFlagHasCharacter と PlaceFlagHasImage の両方が定義されている時
 |Convolution|Gradient glow|
 
 
-### PlaceObject3 
+### PlaceObject3 [#c4b42cb4]
 SWF 8 以降のバージョンで使用できます。
 
 |フィールド|型|コメント|
@@ -69,14 +69,14 @@ SWF 8 以降のバージョンで使用できます。
 |BitmapCache|If PlaceFlagHasCacheAsBitmap, [UI8](基本的なデータ型_整数型とバイトオーダー)|0 = ビットマップキャッシュ無効<br>1 ～ 255 = ビットマップキャッシュ有効|
 |ClipActions|If PlaceFlagHasClipActions, [CLIPACTIONS](表示リスト_表示リストタグ_PlaceObject2#ClipActions)|SWF 5 以降: クリップアクションのデータ|
 
-### FILTERLIST 
+### FILTERLIST [#FILTERLIST]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
 |NumberOfFilters|[UI8](基本的なデータ型_整数型とバイトオーダー)|フィルタの数|
 |Filter|FILTER[NumberOfFilters]|フィルタのリスト|
 
-### FILTER 
+### FILTER [#FILTER]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -90,7 +90,7 @@ SWF 8 以降のバージョンで使用できます。
 |ColorMatrixFilter|If FilterID = 6, COLORMATRIXFILTER|カラーマトリックスフィルター|
 |GradientBevelFilter|If FilterID = 7, GRADIENTBEVELFILTER|グラデーションベベルフィルター|
 
-### COLORMATRIXFILTER 
+### COLORMATRIXFILTER [#COLORMATRIXFILTER]
 
 カラーマトリックスフィルターは、表示リスト内のオブジェクトに対して色変換を適用します。
 表示リストオブジェクトの、RGBA 入力ピクセルに対して次の方法で計算されます。
@@ -106,7 +106,7 @@ SWF 8 以降のバージョンで使用できます。
 |Matrix|[FLOAT](基本的なデータ型_浮動小数点数)[20]|カラーマトリックス値|
 
 
-### CONVOLUTIONFILTER 
+### CONVOLUTIONFILTER [#CONVOLUTIONFILTER]
 
 畳み込みフィルターは、2 次元の離散値の畳み込みを実行します。
 これは、次の式によって各ピクセルに対して適用されます。
@@ -135,7 +135,7 @@ Clamp フラグでは、入力ピクセルが外側にはみ出てしまった�
 |Clamp|[UB](基本的なデータ型_ビット値)[1]|Clamp モード|
 |PreserveAlpha|[UB](基本的なデータ型_ビット値)[1]|アルファチャネル保護|
 
-### BLURFILTER 
+### BLURFILTER [#BLURFILTER]
 
 ブラーフィルターは、サブピクセルの正確なメディアンフィルターです (ボックスフィルタとも呼ばれます)。
 このフィルターは、 RGBA チャネルのそれぞれに適用されます。
@@ -160,7 +160,7 @@ Clamp フラグでは、入力ピクセルが外側にはみ出てしまった�
 |Passes|[UB](基本的なデータ型_ビット値)[5]|ブラーをかけるパスの数|
 |Reserved|[UB](基本的なデータ型_ビット値)[3]|常に 0|
 
-### DROPSHADOWFILTER 
+### DROPSHADOWFILTER [#DROPSHADOWFILTER]
 
 ドロップシャドウフィルターは、ブラーフィルターをベースにしています。影のピクセルを生成するために、ブラーフィルターはアルファチャネルにのみ適用されます。
 
@@ -190,7 +190,7 @@ Strength の値は標準の場合、固定小数点数で 1.0 になります。
 |CompositeSource|[UB](基本的なデータ型_ビット値)[1]|合成ソース (常に 1)|
 |Passes|[UB](基本的なデータ型_ビット値)[5]|ブラーをかけるパスの数|
 
-### GLOWFILTER 
+### GLOWFILTER [#GLOWFILTER]
 
 グローフィルターは、ドロップシャドウフィルターとほぼ同じ方法で動作します。
 違いは、距離と角度がないところで、わずかにこちらの方が高速に動作します。
@@ -206,7 +206,7 @@ Strength の値は標準の場合、固定小数点数で 1.0 になります。
 |CompositeSource|[UB](基本的なデータ型_ビット値)[1]|合成ソース (常に 1)|
 |Passes|[UB](基本的なデータ型_ビット値)[5]|ブラーをかけるパスの数|
 
-### BEVELFILTER 
+### BEVELFILTER [#BEVELFILTER]
 
 ベベルフィルターは、滑らかなベベルを表示リストのオブジェクトに対して適用します。
 
@@ -225,12 +225,12 @@ Strength の値は標準の場合、固定小数点数で 1.0 になります。
 |OnTop|[UB](基本的なデータ型_ビット値)[1]|OnTop モード|
 |Passes|[UB](基本的なデータ型_ビット値)[4]|ブラーのパスの数|
 
-### グラデーショングローとグラデーションベベル 
+### グラデーショングローとグラデーションベベル [#ne11a5f9]
 
 グラデーショングロフィルターーとグラデーションベベルフィルターは、通常のグローフィルターとベベルフィルターの拡張で、単色の代わりにグラデーションの色を使います。
 合成モードのうち 1 つが指定されている時は、シャドウピクセルプレーンの単色の値に乗算を適用する代わりに、グラデーションの利得値が結果のピクセルに直接マッピングされます。
 
-### GRADIENTGLOWFILTER
+### GRADIENTGLOWFILTER[#GRADIENTGLOWFILTER]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -248,7 +248,7 @@ Strength の値は標準の場合、固定小数点数で 1.0 になります。
 |OnTop|[UB](基本的なデータ型_ビット値)[1]|OnTop モード|
 |Passes|[UB](基本的なデータ型_ビット値)[4]|ブラーをかけるパスの数|
 
-### GRADIENTBEVELFILTER
+### GRADIENTBEVELFILTER[#GRADIENTBEVELFILTER]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -266,6 +266,6 @@ Strength の値は標準の場合、固定小数点数で 1.0 になります。
 |OnTop|[UB](基本的なデータ型_ビット値)[1]|OnTop モード|
 |Passes|[UB](基本的なデータ型_ビット値)[4]|ブラーをかけるパスの数|
 
-### 移動 
+### 移動 [#u331bbd4]
 * 前のページ : [PlaceObject2](表示リスト_表示リストタグ_PlaceObject2)
 * 次のページ : [ClipEventFlags](表示リスト_表示リストタグ_ClipEventFlags)

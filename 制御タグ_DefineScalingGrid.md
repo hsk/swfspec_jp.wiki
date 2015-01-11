@@ -1,4 +1,4 @@
-## DefineScalingGrid 
+## DefineScalingGrid [#pa696ff6]
 
 DefineScalingGrid タグは、9 スライススケーリングの概念を導入します。
 これは、スプライトもしくはボタンのキャラクタに、部品スタイルのスケーリングを適用します。
@@ -8,7 +8,7 @@ DefineScalingGrid タグを適用する時、 Flash Player はスプライトか
 角にあたる部分は大きさが変更されず、残りの部分は必要であれば拡大、縮小されます。
 
 
-### DefineScalingGrid 
+### DefineScalingGrid [#a00421a6]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -38,6 +38,6 @@ Flash Player は形状にフィットさせるためにキャラクタを引き�
 DefineScalingGrid は SWF 8 以降で使用可能です。
 
 
-### 移動 
+### 移動 [#u331bbd4]
 * 前のページ : [Metadata](制御タグ_Metadata)
 * 次のページ : [DefineSceneAndFrameLabelData](制御タグ_DefineSceneAndFrameLabelData)

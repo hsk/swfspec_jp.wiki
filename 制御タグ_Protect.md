@@ -1,4 +1,4 @@
-## Protect 
+## Protect [#yd815d25]
 
 Protect タグは、ファイルがオーサリング環境での編集用にインポートできないことを示します。
 Protect タグにデータがない場合 (tag length = 0)、 SWF はインポート不可になります。
@@ -14,12 +14,12 @@ EnableDebugger タグも、 MD5 ハッシュアルゴリズムが使われてい
 
 Protect タグは SWF 2 以降で使用可能です。
 
-### Protect 
+### Protect [#b55f078a]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
 |Header|[RECORDHEADER](SWFの構造要約_タグのフォーマット)|タグタイプ = 24|
 
-### 移動 
+### 移動 [#u331bbd4]
 * 前のページ : [FrameLabel](制御タグ_FrameLabel)
 * 次のページ : [End](制御タグ_End)

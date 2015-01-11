@@ -1,6 +1,6 @@
-## Screen Video V2 bitstream format 
+## Screen Video V2 bitstream format [#l4a07312]
 
-### SCREENV2VIDEOPACKET 
+### SCREENV2VIDEOPACKET [#SCREENV2VIDEOPACKET]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -16,9 +16,9 @@
 |IFrameImage|If HasIFrameImage,<br>IMAGEBLOCKV2[n]|Blocks of image data<br>representing interblocks that<br>must be combined with the<br>previous keyblocks to<br>produce the image. See<br>Block format for details of<br>how to calculate n. Blocks<br>are ordered from bottom left<br>to top right in rows.|
 
 
-## Image Block V2 
+## Image Block V2 [#t74f2ef3]
 
-### IMAGEBLOCKV2 
+### IMAGEBLOCKV2 [#IMAGEBLOCKV2]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -28,9 +28,9 @@
 |Data|If DataSize > 0, UI8[DataSize]|Pixel data compressed using<br>ZLIB. Pixels are ordered<br>from bottom left to top right<br>in rows. Each pixel is three<br>bytes: B, G, R.|
 
 
-## Image format 
+## Image format [#ufadbabd]
 
-### IMAGEFORMAT 
+### IMAGEFORMAT [#IMAGEFORMAT]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -40,24 +40,24 @@
 |ZlibPrimeCompressCurrent|UB[1]|If 1, the current data block<br>was produced with the ZLIB<br>priming technique of<br>compression.|
 |ZlibPrimeCompressPrevious|UB[1]|If 1, the previous data block<br>was produced with the ZLIB<br>priming technique of<br>compression.|
 
-## Image block diff position 
+## Image block diff position [#db66992e]
 
-### IMAGEDIFFPOSITION 
+### IMAGEDIFFPOSITION [#IMAGEDIFFPOSITION]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
 |RowStart|UI8|Indicates the first scan line of<br>the block that contains the<br>image data.|
 |Height|UI8|Indicates the height, in<br>contiguous scan lines, of the<br>image data.|
 
-## Image block prime position 
+## Image block prime position [#h9d8668a]
 
-### IMAGEPRIMEPOSITION 
+### IMAGEPRIMEPOSITION [#IMAGEPRIMEPOSITION]
 
 |フィールド|型|コメント|
 | --- | --- | --- |
 |Block column|Ui8|Indicates the position of the<br>source block.|
 |Block row|Ui8|Indicates the position|
 
-### 移動 
+### 移動 [#u331bbd4]
 * 前のページ : [Screen Video ビットストリームフォーマット](ビデオ_Screen_Video_ビットストリームフォーマット)
 * 次のページ : [On2 Truemotion VP6 ビットストリームフォーマット](ビデオ_On2_Truemotion_VP6_ビットストリームフォーマット)
