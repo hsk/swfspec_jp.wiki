@@ -4,9 +4,9 @@
 |フィールド|型|コメント|
 | --- | --- | --- |
 |Header|RECORDHEADER|タグタイプ = 87|
-|Tag|UI16|16-bit character ID|
-|Reserved|U32|Reserved space; must be 0|
-|Data|BINARY|A blob of binary data, up to the end of the tag|
+|Tag|UI16|16ビットキャラクターID|
+|Reserved|U32|予約済みの空白。 必ず0|
+|Data|BINARY|タグの最後までバイナリデータのブロブ|
 
 ### 移動 
 * 前のページ : [[バイナリデータ]]
