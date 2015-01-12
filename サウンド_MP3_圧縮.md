@@ -3,22 +3,30 @@
 
 ### MP3 sound data
 
-MP3 sound data is described in the following table:
+<!-- MP3 sound data is described in the following table: -->
 
-|Field|Type|Comment|
+MP3サウンドデータは、次の表で説明されています:
+
+|フィールド|型|コメント|
 | --- | --- | --- |
 |SeekSamples|SI16|Number of samples to skip.|
 |Mp3Frames|MP3FRAME[zero or more]|Array of MP3 frames.|
 
-For an explanation of the the SeekSamples field, see “Frame subdivision for streaming sound”.
-Note: For event sounds, SeekSamples is limited to specifying initial latency.
+<!-- For an explanation of the the SeekSamples field, see “Frame subdivision for streaming sound”. -->
+<!-- Note: For event sounds, SeekSamples is limited to specifying initial latency. -->
+
+SeekSamplesフィールドの説明については、「サウンドをストリーミングするためのフレーム細分割」を参照してください。
+注：イベントサウンドの場合、SeekSamplesは、初期の待ち時間を指定することに限定されている。
 
 ### MP3 frame
 
-The MP3FRAME record corresponds exactly to an MPEG audio frame that you would find in an MP3 music file.
-The first 32 bits of the frame contain header information, followed by an array of bytes, which are the encoded audio samples.
+<!-- The MP3FRAME record corresponds exactly to an MPEG audio frame that you would find in an MP3 music file. -->
+<!-- The first 32 bits of the frame contain header information, followed by an array of bytes, which are the encoded audio samples. -->
 
-|Field|Type|Comment|
+MP3FRAMEレコードは正確にあなたがMP3音楽ファイルで見つけるだろうMPEGオーディオフレームに対応する。
+フレームの最初の32ビットは、符号化されたオーディオサンプルであるバイトの配列に続く、ヘッダ情報を含む。
+
+|フィールド|型|コメント|
 | --- | --- | --- |
 |Syncword|UB[11]|Frame sync. All bits must be set.|
 |MpegVersion|UB[2]|MPEG2.5 is an extension to MPEG2 that handles very low bitrates, allowing the use of lower sampling frequencies. 0 = MPEG Version 2.5; 1 = reserved; 2 = MPEG Version 2; 3 = MPEG Version 1|
@@ -35,11 +43,15 @@ The first 32 bits of the frame contain header information, followed by an array 
 |Emphasis|UB[2]|0 = none; 1 = 50/15 ms; 2 = reserved; 3 = CCIT J.17|
 |SampleData|UB[size of sample data*]|The encoded audio samples|
 
-\* The size of the sample data is calculated like this (using integer arithmetic):
+<!--  \* The size of the sample data is calculated like this (using integer arithmetic): -->
+
+\*サンプルデータのサイズは（整数演算を使用して）次のように計算される。
 
 	Size = (((MpegVersion == MPEG1 ? 144 : 72) * Bitrate) / SamplingRate) + PaddingBit - 4
 
-For example: The size of the sample data for an MPEG1 frame with a Bitrate of 128000, a SamplingRate of 44100, and PaddingBit of 1 is:
+<!-- For example: The size of the sample data for an MPEG1 frame with a Bitrate of 128000, a SamplingRate of 44100, and PaddingBit of 1 is: -->
+
+例えば：128000のビットレート、44100のサンプリングレート、および1のPaddingBitのMPEG1フレームのサンプルデータのサイズは、次のとおりです:
 
 	Size = (144 * 128000) / 44100 + 1 – 4 = 414 bytes
 
