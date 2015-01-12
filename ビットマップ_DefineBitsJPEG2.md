@@ -7,5 +7,5 @@
 |ImageData|UI8[データサイズ]|JPEG, PNG, GIF89a のいずれかの圧縮済み画像データ|
 
 ### 移動 
-* 前のページ : [ビットマップ](ビットマップ)
-* 次のページ : [ビットマップ](ビットマップ)
+* 前のページ : [JPEGTables](ビットマップ_JPEGTables)
+* 次のページ : [DefineBitsJPEG3](ビットマップ_DefineBitsJPEG3)

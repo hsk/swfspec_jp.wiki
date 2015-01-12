@@ -7,5 +7,5 @@
 
 
 ### 移動 
-* 前のページ : [ビットマップ](ビットマップ)
-* 次のページ : [ビットマップ](ビットマップ)
+* 前のページ : [DefineBits](ビットマップ_DefineBits)
+* 次のページ : [DefineBitsJPEG2](ビットマップ_DefineBitsJPEG2)

@@ -23,5 +23,5 @@
 
 
 ### 移動 
-* 前のページ : [ビットマップ](ビットマップ)
-* 次のページ : [ビットマップ](ビットマップ)
+* 前のページ : [DefineBitsLossless](ビットマップ_DefineBitsLossless)
+* 次のページ : [DefineBitsJPEG4](ビットマップ_DefineBitsJPEG4)

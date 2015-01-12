@@ -57,5 +57,6 @@ __PIX24__
 
 
 ### 移動 
-* 前のページ : [ビットマップ](ビットマップ)
-* 次のページ : [ビットマップ](ビットマップ)
+* 前のページ : [DefineBitsJPEG3](ビットマップ_DefineBitsJPEG3)
+* 次のページ : [DefineBitsLossless2](ビットマップ_DefineBitsLossless2)
+

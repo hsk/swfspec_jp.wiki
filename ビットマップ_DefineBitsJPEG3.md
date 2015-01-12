@@ -9,5 +9,5 @@
 |BitmapAlphaData|UI8[アルファデータサイズ]|ZLIB で圧縮されたアルファデータの配列。<br>タグに JPEG データが含まれる場合にのみサポートされる。<br>1 バイトが 1 ピクセルにそれぞれ対応する。<br>解凍後のサイズは JPEG 画像の (width * height) に一致しなければならない (must)。|
 
 ### 移動 
-* 前のページ : [ビットマップ](ビットマップ)
-* 次のページ : [ビットマップ](ビットマップ)
+* 前のページ : [DefineBitsJPEG2](ビットマップ_DefineBitsJPEG2)
+* 次のページ : [DefineBitsLossless](ビットマップ_DefineBitsLossless)
