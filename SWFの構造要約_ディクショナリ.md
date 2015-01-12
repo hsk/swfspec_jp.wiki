@@ -16,7 +16,7 @@
 
 次の図は、定義タグと制御タグ、ディクショナリの関係を表しています。
 
-&ref(dictionary.png,nolink);
+![dictionary.png](images/dictionary.png);
 
 ### 移動 
 * 前のページ : [SWF ファイル中のタグの順番](SWFの構造要約_SWF_ファイル中のタグの順番)

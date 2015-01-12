@@ -99,7 +99,7 @@ SWF 8 以降のバージョンで使用できます。
 行列の値は、行ごとに上から下へ、各行は左から右へ向かって保存されます。
 最後の行は常に (0,0,0,0,1) として扱われるため、これは保存する必要がありません。
 
-&ref(ColorMatrixFilter.png,nolink);
+![ColorMatrixFilter.png](images/ColorMatrixFilter.png);
 
 |フィールド|型|コメント|
 | --- | --- | --- |
@@ -112,7 +112,7 @@ SWF 8 以降のバージョンで使用できます。
 これは、次の式によって各ピクセルに対して適用されます。
 F は入力ピクセルプレーン、 G は入力行列、 H は出力ピクセルプレーンを表します。
 
-&ref(ConvolutionFilter.png,nolink);
+![ConvolutionFilter.png](images/ConvolutionFilter.png);
 
 (訳注： ↑ 数学良く分からないですが、この式Σとか抜けてる気がします。)
 
@@ -148,7 +148,7 @@ Clamp フラグでは、入力ピクセルが外側にはみ出てしまった�
 フィルタをウインドウは常に Flash Player のピクセルの中心です。
 ```
 
-&ref(BlurFilter.png,nolink);
+![BlurFilter.png](images/BlurFilter.png);
 
 パス数を 3 に設定すると、ガウスブラーフィルターと全く同一になります。
 もっと高いパス数にすることも可能ですが、パフォーマンスの観点により、 Adobe はお勧めしません。
