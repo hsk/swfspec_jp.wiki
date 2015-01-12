@@ -50,6 +50,9 @@ x' = x * ScaleX + y * RotateSkew1 + TranslateX
 y' = x * RotateSkew0 + y * ScaleY + TranslateY
 ```
 
+<!-- The following table describes how the members of the matrix are used for each type of operation: -->
+
+以下の表は、マトリックスのメンバーが各種動作のために使用される方法を説明します:
 
 |~|ScaleX|RotateSkew0|RotateSkew1|ScaleY|
 | --- | --- | --- | --- | --- |
@@ -58,9 +61,6 @@ y' = x * RotateSkew0 + y * ScaleY + TranslateY
 |Shear|Nothing|Horizontal proportionality constant|Vertical proportionality constant|Nothing|
 |Reflection|Horizontal reflection component|Nothing|Nothing|Vertical reflection component|
 
-<!-- The following table describes how the members of the matrix are used for each type of operation: -->
-
-以下の表は、マトリックスのメンバーが各種動作のために使用される方法を説明します:
 
 ### 移動
 * 前のページ : [矩形レコード](基本的なデータ型_矩形レコード)
