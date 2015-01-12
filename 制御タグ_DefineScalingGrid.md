@@ -22,7 +22,7 @@ Flash Player は真ん中の領域の矩形を使って、 9 スライスグリ�
 0 の場合は、Flash Player は DefineScalingGrid タグを無視します。
 スプライトかボタンに DefineScalingGrid が割り当てられている時、キャラクタの 9 つの領域は次の図のようにしてスケーリングされます。
 
-![ScalingGrid.png](images/ScalingGrid.png);
+![ScalingGrid.png](images/ScalingGrid.png)
 
 9 スライススケーリングは、指定されたキャラクタの子要素にはなりません。
 テキストを内側に入れたりすることもできません。
