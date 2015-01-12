@@ -24,3 +24,7 @@
 |InitialSampleRight|SI16|First sample for right<br>channel. Identical to first<br>sample in uncompressed<br>sound.|
 |InitialIndexRight|UB[6]|Initial index into the<br>ADPCM StepSizeTable*<br>for right channel|
 |AdpcmCodeData|UB[8190 * (AdpcmCodeSize+2)]|4095 ADPCM codes per<br>channel, total 8190. Each<br>sample is<br>(AdpcmCodeSize + 2) bits.<br>Channel data is interleaved<br>left, then right.|
+
+### 移動
+* 前のページ : [ストリーミングサウンド](サウンド_ストリーミングサウンド)
+* 次のページ : [MP3 圧縮](サウンド_MP3_圧縮)

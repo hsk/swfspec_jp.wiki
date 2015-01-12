@@ -42,3 +42,7 @@ The first 32 bits of the frame contain header information, followed by an array 
 For example: The size of the sample data for an MPEG1 frame with a Bitrate of 128000, a SamplingRate of 44100, and PaddingBit of 1 is:
 
 	Size = (144 * 128000) / 44100 + 1 – 4 = 414 bytes
+
+### 移動
+* 前のページ : [ADPCM 圧縮](サウンド_ADPCM_圧縮)
+* 次のページ : [Nellymoser 圧縮](サウンド_Nellymoser_圧縮)
